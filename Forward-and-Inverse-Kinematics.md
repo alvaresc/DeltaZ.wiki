@@ -1,0 +1,1 @@
+Talk about modeling robots to know where they exist in space.
