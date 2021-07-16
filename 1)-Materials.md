@@ -6,7 +6,7 @@ What you will need to make this project happen
     <li>
       <a href="#BOM">BOM</a>
       <ul>
-        <li><a href="#essential-parts">Essential Parts/a></li>
+        <li><a href="#essential-parts">Essential Parts</a></li>
         <li><a href="#optional-parts">Optional Parts</a></li>
       </ul>
     </li>
