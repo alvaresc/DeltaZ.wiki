@@ -1,0 +1,1 @@
+Cool ways to input information about the outside world to the robot
