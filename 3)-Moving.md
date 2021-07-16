@@ -1,1 +1,0 @@
-Explain how to downlaod GUI/run code to get robot moving
