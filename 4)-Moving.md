@@ -2,7 +2,7 @@ Explain how to get robot moving
 
 <!-- TABLE OF CONTENTS -->
 <details open="open">
-  <summary>Table of Contents</summary>
+  <summary>Contents</summary>
   <ol>
     <li><a href="#first-movements">First Movements</a></li>
     <li><a href="#forward-and-inverse-kinematics">Forward and Inverse Kinematics</a></li>
