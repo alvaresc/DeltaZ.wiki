@@ -1,1 +1,0 @@
-Talk about how robots interact with their environment and how this is useful
