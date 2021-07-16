@@ -1,1 +1,0 @@
-BOM + shopping links as well as assembly/printing instructions
