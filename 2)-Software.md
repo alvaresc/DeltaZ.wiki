@@ -20,6 +20,13 @@ Get you on the right track for setting up DetlaZ's software
         <li><a href="#running-the-deltaz-gui">Running the DeltaZ GUI</a></li>
       </ul>
     </li>
+    <li>
+      <a href="#tinkerCAD">tinkerCAD</a>
+      <ul>
+        <li><a href="#sign-up">Sign Up</a></li>
+        <li><a href="#tutorials">Tutorials</a></li>
+      </ul>
+    </li>
   </ol>
 </details>
 
@@ -32,4 +39,9 @@ Get you on the right track for setting up DetlaZ's software
 # GUI
 ### Install MATLAB Runtime Compiler
 ### Running the DeltaZ GUI
+
+# TinkerCAD
+Note that this is not essential unless you wish to design your own circuits or hardware. 
+### Create Account
+### Tutorials 
 
