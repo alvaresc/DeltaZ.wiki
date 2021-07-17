@@ -1,4 +1,4 @@
-Welcome to the DeltaZ wiki!
+__Welcome to the DeltaZ wiki!
 
 <!-- TABLE OF CONTENTS -->
 <details open="open">
