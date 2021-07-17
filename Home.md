@@ -5,7 +5,7 @@ Welcome to the DeltaZ wiki!
   <summary>Table of Contents</summary>
   <ol>
     <li>
-      <a href="#about-deltaz">About DeltaZ</a>
+      <a href="#https://github.com/alvaresc/DeltaZ/wiki/1)-Materials">Materials</a>
     </li>
     <li>
       <a href="#getting-started">Getting Started</a>
