@@ -19,5 +19,6 @@ Explain how to get robot moving
 # Workspace
 
 # Special Functions
+(For more advanced users)
 
 # Videos of Other Manipulators
