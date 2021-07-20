@@ -16,6 +16,7 @@ Cool ways to input information about the outside world to the robot
         <li><a href="#Ultrasonic-Sensor">Ultrasonic Sensor</a></li>
         <li><a href="#Photoresistor">Photoresistor</a></li>
         <li><a href="#Force-Sensitive-Resistor">Force Sensitive Resistor</a></li>
+        <li><a href="#combining-inputs">Combining Inputs</a></li>
       </ul>
     </li>
   </ol>
@@ -30,3 +31,4 @@ Cool ways to input information about the outside world to the robot
 ### Ultrasonic Sensor
 ### Photoresistor
 ### Force Sensitive Resistor
+### Combining Inputs
