@@ -25,14 +25,20 @@ There are some parts of the DeltaZ which are essential to the construction and f
 ### Essential Parts
 | Part (Linked)| Description | Quantity    | Unit Cost | Total Cost |
 |   :----:   |    :----:   |   :----:   |   :----:   |   :----:   |
-| [Part1](https://www.amazon.com/) | Cool part | 10   | $10.00 | $100.00 |
+| [Arduino Nano](https://www.amazon.com/ATmega328P-Microcontroller-Board-Cable-Arduino/dp/B00NLAMS9C/ref=asc_df_B00NLAMS9C/?tag=hyprod-20&linkCode=df0&hvadid=309776868400&hvpos=&hvnetw=g&hvrand=11064455047215980478&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9016050&hvtargid=pla-593018008274&psc=1) | Microcontroller with headers | 1 | $9.99 | $9.99 |
+| [Expansion Shield](https://www.amazon.com/HiLetgo-Expansion-Sensor-Arduino-Duemilanove/dp/B00OLBDXC6/ref=sr_1_17?dchild=1&keywords=arduino+nano+expansion+board&qid=1626820970&sr=8-17)| Shield for Nano | 1 | $5.29 | $5.29 |
+| [Servos](https://www.amazon.com/MG90S-Servo-Motor-Helicopter-Arduino/dp/B07L6FZVT1/ref=sr_1_6?crid=11I9YL8RPQNN0&dchild=1&keywords=mg90s&qid=1626821217&s=toys-and-games&sprefix=mg90s%2Ctoys-and-games%2C173&sr=1-6) | 4 of MG90s metal gear servos | 1 | $15.98 | $15.98 |
 | [Part2](https://www.amazon.com/)| another cool part| 2 | $100.10 | $200.20 |
+
+
 
 ### Optional Parts
 | Part (Linked)| Description | Quantity    | Unit Cost | Total Cost |
 |   :----:   |    :----:   |   :----:   |   :----:   |   :----:   |
 | [Part1](https://www.amazon.com/) | Cool part | 10   | $10.00 | $100.00 |
 | [Part2](https://www.amazon.com/)| another cool part| 2 | $100.10 | $200.20 |
+
+
 
 # Filament
 ### Rigid 
