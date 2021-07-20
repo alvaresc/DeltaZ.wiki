@@ -12,6 +12,10 @@ What you will need to make this project happen
     </li>
     <li>
       <a href="#filament">Filament</a>
+      <ul>
+        <li><a href="#rigid">Rigid</a></li>
+        <li><a href="#flexible">Flexible</a></li>
+      </ul>
     </li>
   </ol>
 </details>
@@ -30,8 +34,20 @@ What you will need to make this project happen
 | [Part2](https://www.amazon.com/)| another cool part| 2 | $100.10 | $200.20 |
 
 # Filament
-All of the rigid components of the robot will be printed out of PLA. Any PLA of any color that is suitable for your printer will work. If you are going to purchase PLA, remember to purchase the correct diameter of filament - some printers call for 2.85 mm filament, and other call for 1.75 mm filament. If you must purchase PLA, here are my recommended filaments: 
+### Rigid 
+All of the rigid components of the robot will be printed out of PLA (polylactic acid). Any PLA of any color that is suitable for your printer will work for DeltaZ. If you are going to purchase PLA, remember to purchase the correct diameter of filament - some printers call for 2.85 mm filament, and other call for 1.75 mm filament. If you must purchase PLA, here are my recommended filaments: 
 
 -Recommended 1.75 mm PLA filament ($19.99/kg): [Overture PLA](https://www.amazon.com/OVERTURE-Filament-Printer-Dimensional-Accuracy/dp/B08HVP2Q1C/ref=sr_1_1_sspa?dchild=1&keywords=PLA&qid=1626818062&sr=8-1-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUEyVzROUExWUzBGOUxKJmVuY3J5cHRlZElkPUEwNjM5NjQ3M0JWSzBQRllKRDNJQiZlbmNyeXB0ZWRBZElkPUEwNDE2Mzc1VDMwWFdPMlY1VkNEJndpZGdldE5hbWU9c3BfYXRmJmFjdGlvbj1jbGlja1JlZGlyZWN0JmRvTm90TG9nQ2xpY2s9dHJ1ZQ==)
 
 -Recommended 2.85 mm PLA filament ($24.88/kg): [eSUN PLA](https://www.amazon.com/eSUN-Printer-Filament-2-2lbs-Diameter/dp/B01EKFV4RS/ref=sr_1_3?dchild=1&keywords=PLA+2.85+mm&qid=1626818478&sr=8-3)
+
+Again, there really isn't a "magic" PLA here. Anything that works with your printer will work just fine for the robot. 
+
+### Flexible
+The flexible components of DeltaZ are printed from a flexible material called TPU (thermoplastic polyurethane). TPU is not as common as PLA, so it is likely that you will need to purchase this. There is one type of TPU95a (TPU with a hardness rating of 95a). If you have a bowden drive printer (filament driving motor is not on the extruder), then you should order one of the two filaments below. Although many places online will say that you cannot print TPU on a bowden drive printer, the SainSmart and Ultimaker PLA will work. If you need to purchase TPU:
+
+-Recommended 1.75 mm TPU filament ($29.99/0.8kg): [SainSmart TPU](https://www.amazon.com/SainSmart-Flexible-Printing-Filament-Dimensional/dp/B00TI3JUUQ/ref=sr_1_1_sspa?dchild=1&keywords=sainsmart%2BTPU&qid=1626819135&sr=8-1-spons&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUEyVjU1UlJMTlNNWDhBJmVuY3J5cHRlZElkPUEwMjA5NTMxMzdFQjhZTEhPRVpWVSZlbmNyeXB0ZWRBZElkPUEwNzQwMTkwMTVHWFM2NzlBSTJYSyZ3aWRnZXROYW1lPXNwX2F0ZiZhY3Rpb249Y2xpY2tSZWRpcmVjdCZkb05vdExvZ0NsaWNrPXRydWU&th=1)
+
+-Recommended 2.85 mm PLA filament ($49.95/0.75 kg): [Ultimaker TPU](https://www.dynamism.com/ultimaker-nfc-pla-white.html)
+
+I know that the Ultimaker 2.85 mm TPU filament is expensive, but it is the only 2.85 mm TPU that I have worked with and can guarantee will work for you. If that is out of your price range, then [Polymaker TPU](https://www.amazon.com/Polymaker-PolyFlex-Flexible-Filament-Dimensional/dp/B083XJ2NQ8/ref=sr_1_3?dchild=1&keywords=2.85+mm+TPU+95A&qid=1626819617&sr=8-3) at $29.99 would be a better option for you (based on its reviews). For more information on 3D printing and tips on how to get your TPU prints to work, see the 3D Printing section of the [2) Building](https://github.com/alvaresc/DeltaZ/wiki/2)-Building) page.
