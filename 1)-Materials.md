@@ -21,6 +21,7 @@ What you will need to make this project happen
 </details>
 
 # BOM
+There are some parts of the DeltaZ which are essential to the construction and functioning of the robot. 
 ### Essential Parts
 | Part (Linked)| Description | Quantity    | Unit Cost | Total Cost |
 |   :----:   |    :----:   |   :----:   |   :----:   |   :----:   |
