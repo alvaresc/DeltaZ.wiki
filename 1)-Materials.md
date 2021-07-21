@@ -22,7 +22,8 @@ What you will need to make this project happen
 </details>
 
 # BOM
-There are some parts of the DeltaZ which are essential to the construction and functioning of the robot. I would recommend buying fasteners from [BoltDepot](https://www.boltdepot.com/Default.aspx) since you are able to buy part of a package. Shipping is reasonable as well.
+There are some parts of the DeltaZ which are essential to the construction and functioning of the robot. I would recommend buying fasteners from [BoltDepot](https://www.boltdepot.com/Default.aspx) since you are able to buy part of a package. Note that the nuts, bolts, and washers are pretty tiny so you may want to order a few extra incase you drop them. 
+
 ### Essential Parts
 | Part (Linked)| Description | Quantity    | Unit Cost | Total Cost |
 |   :----:   |    :----:   |   :----:   |   :----:   |   :----:   |
@@ -46,12 +47,19 @@ There are a few simple tools that you will need to assemble DeltaZ. If you have 
 | **TOTAL**| - |  3 | - | $9.53 |
 
 ### Optional Parts
-Depending on if you are interested in learning about inputs and sensing, you make or may not decide to purchase any of the parts from the list. I will provide information about each of the inputs in the [6) Sensing](https://github.com/alvaresc/DeltaZ/wiki/6)-Sensing) section, but you do not need to buy every input device (unless you want to). I would most recommend the potentiometer, force sensitive resistor, and thumbstick. If you are interested in learning about sensing, you will need to buy the first three parts, the breadboard and cables. Also, if you plan on adding an additonal servo or other high draw elements to your DeltaZ, you must use an external power supply to meet the current demand of your components (the total current draw must be under 0.5A with USB supply or under 1A with external barrel supply).
+Depending on if you are interested in learning about inputs and sensing, you make or may not decide to purchase any of the parts from the list. I will provide information about each of the inputs in the [6) Sensing](https://github.com/alvaresc/DeltaZ/wiki/6)-Sensing) section, but you do not need to buy every input device (unless you want to). I would most recommend the potentiometer, force sensitive resistor if you had to only pick two inputs. If you are interested in learning about inputs, I recommend buying, at minimum, a breadboard and the male to female jumper cables. Also, if you plan on adding an additional servo or other high draw elements to your DeltaZ, you must use an external power supply to meet the current demand of your components (the total current draw must be under 0.5A with USB supply or under 1A with external barrel supply). Most of the parts are linked to Sparkfun, a reputable electronic component distributor. 
 
-| Part (Linked)| Description | Quantity    | Unit Cost | Total Cost |
-|   :----:   |    :----:   |   :----:   |   :----:   |   :----:   |
-| [Breadboard](https://www.amazon.com/Qunqi-point-Experiment-Breadboard-5-5%C3%978-2%C3%970-85cm/dp/B0135IQ0ZC/ref=sr_1_21?dchild=1&keywords=small+breadboard&qid=1626884687&refinements=p_85%3A2470955011&rnid=2470954011&rps=1&sr=8-21) | Small breadboard | 1 | $4.99 | $4.99 |
-| [Part2](https://www.amazon.com/)| another cool part| 2 | $100.10 | $200.20 |
+| Part (Linked)| Description | Quantity    | Unit Cost | Total Cost | Notes |
+|   :----:   |    :----:   |   :----:   |   :----:   |   :----:   |   :----:   |
+| [Breadboard](https://www.sparkfun.com/products/12002) | Small breadboard with adhesive | 1 | $4.95 | $4.95 | Recommended for wiring inputs |
+| [Male to female jumpers](https://www.sparkfun.com/products/9385)| 10 pack M/F | 1 | $4.50 | $4.50 | Useful for routing signals from Arduino to breadboard|
+| [Low profile jumpers](https://www.sparkfun.com/products/124)| 140 pc jumper wire kit | 1 | $5.95 | $5.95 | Useful routing signals neatly on breadboard|
+| [Photocel](https://www.sparkfun.com/products/9088) | Mini Photocell | 1 | $1.50 | $1.50 | Requires 10K resistor |
+| [Force sensitive resistor](https://www.sparkfun.com/products/9375) | 0.5" FSR | 1 | $6.95 | $6.95 | Requires 10K resistor |
+| [Potentiometer](https://www.sparkfun.com/products/9806) | 10K trimpot with knob | 1 | $0.95 | $0.95 | - |
+| [10K Resistors](https://www.sparkfun.com/products/14491) | 20 pack of 10K resistors | 1 | $1.20 | $1.20 | Necessary for Photocell and FSR |
+| [Servo Extender](https://www.sparkfun.com/products/15808) | M/F Servo extension cable | 1 | $2.95 | $2.95 | Must Remove Shroud! Route ground, voltage and signal from Arduino to breadboard |
+| [Breadboard](https://www.sparkfun.com/products/12002) | Small breadboard with adhesive | 1 | $4.95 | $4.95 | Recommended for wiring inputs |
 
 
 
