@@ -43,20 +43,16 @@ There are a few simple tools that you will need to assemble DeltaZ. If you have 
 | [Allen key](https://www.mcmaster.com/7289A13/) | 2.5 mm hex L-key | 1 | $0.20 | $0.20 |
 | [Mini cross wrinch](https://www.amazon.com/PZRT-Spanner-Titanium-Hexagonal-Maintenance/dp/B08QV51VVC/ref=sr_1_2_sspa?dchild=1&keywords=cross+wrench&qid=1626872992&s=hi&sr=1-2-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUExTzRMMDU5OFM2VkswJmVuY3J5cHRlZElkPUEwODczMDAyMzBSUUJSR1VSM1hNTSZlbmNyeXB0ZWRBZElkPUEwMjUyMjExMVo5VE5RWlFHS1JUUiZ3aWRnZXROYW1lPXNwX2F0ZiZhY3Rpb249Y2xpY2tSZWRpcmVjdCZkb05vdExvZ0NsaWNrPXRydWU=)|M2 M2.5 M3 M4 cross wrench| 1 | $5.99 | $5.99 |
 | [Screw driver](https://www.amazon.com/)|Number 0 Phillips| 1 | $3.34 | $3.34 |
-
+| **TOTAL**| - |  3 | - | $9.53 |
 
 ### Optional Parts
+Depending on if you are interested in learning about inputs and sensing, you make or may not decide to purchase any of the parts from the list. I will provide information about each of the inputs in the [6) Sensing](https://github.com/alvaresc/DeltaZ/wiki/6)-Sensing) section, but you do not need to buy every input device (unless you want to). I would most recommend the potentiometer, force sensitive resistor, and thumbstick. If you are interested in learning about sensing, you will need to buy the first two parts, the breadboard and cables. 
+
 | Part (Linked)| Description | Quantity    | Unit Cost | Total Cost |
 |   :----:   |    :----:   |   :----:   |   :----:   |   :----:   |
 | [Part1](https://www.amazon.com/) | Cool part | 10   | $10.00 | $100.00 |
 | [Part2](https://www.amazon.com/)| another cool part| 2 | $100.10 | $200.20 |
 
-
-### Optional Parts
-| Part (Linked)| Description | Quantity    | Unit Cost | Total Cost |
-|   :----:   |    :----:   |   :----:   |   :----:   |   :----:   |
-| [Part1](https://www.amazon.com/) | Cool part | 10   | $10.00 | $100.00 |
-| [Part2](https://www.amazon.com/)| another cool part| 2 | $100.10 | $200.20 |
 
 
 
