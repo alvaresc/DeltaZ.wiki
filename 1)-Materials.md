@@ -46,11 +46,11 @@ There are a few simple tools that you will need to assemble DeltaZ. If you have 
 | **TOTAL**| - |  3 | - | $9.53 |
 
 ### Optional Parts
-Depending on if you are interested in learning about inputs and sensing, you make or may not decide to purchase any of the parts from the list. I will provide information about each of the inputs in the [6) Sensing](https://github.com/alvaresc/DeltaZ/wiki/6)-Sensing) section, but you do not need to buy every input device (unless you want to). I would most recommend the potentiometer, force sensitive resistor, and thumbstick. If you are interested in learning about sensing, you will need to buy the first two parts, the breadboard and cables. 
+Depending on if you are interested in learning about inputs and sensing, you make or may not decide to purchase any of the parts from the list. I will provide information about each of the inputs in the [6) Sensing](https://github.com/alvaresc/DeltaZ/wiki/6)-Sensing) section, but you do not need to buy every input device (unless you want to). I would most recommend the potentiometer, force sensitive resistor, and thumbstick. If you are interested in learning about sensing, you will need to buy the first three parts, the breadboard and cables. Also, if you plan on adding an additonal servo or other high draw elements to your DeltaZ, you must use an external power supply to meet the current demand of your components (the total current draw must be under 0.5A with USB supply or under 1A with external barrel supply).
 
 | Part (Linked)| Description | Quantity    | Unit Cost | Total Cost |
 |   :----:   |    :----:   |   :----:   |   :----:   |   :----:   |
-| [Part1](https://www.amazon.com/) | Cool part | 10   | $10.00 | $100.00 |
+| [Breadboard](https://www.amazon.com/Qunqi-point-Experiment-Breadboard-5-5%C3%978-2%C3%970-85cm/dp/B0135IQ0ZC/ref=sr_1_21?dchild=1&keywords=small+breadboard&qid=1626884687&refinements=p_85%3A2470955011&rnid=2470954011&rps=1&sr=8-21) | Small breadboard | 1 | $4.99 | $4.99 |
 | [Part2](https://www.amazon.com/)| another cool part| 2 | $100.10 | $200.20 |
 
 
