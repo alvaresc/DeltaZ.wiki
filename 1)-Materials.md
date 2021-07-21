@@ -21,15 +21,32 @@ What you will need to make this project happen
 </details>
 
 # BOM
-There are some parts of the DeltaZ which are essential to the construction and functioning of the robot. 
+There are some parts of the DeltaZ which are essential to the construction and functioning of the robot. I would recommend buying fasteners from [BoltDepot](https://www.boltdepot.com/Default.aspx) since you are able to buy part of a package. Shipping is reasonable as well.
 ### Essential Parts
 | Part (Linked)| Description | Quantity    | Unit Cost | Total Cost |
 |   :----:   |    :----:   |   :----:   |   :----:   |   :----:   |
 | [Arduino Nano](https://www.amazon.com/ATmega328P-Microcontroller-Board-Cable-Arduino/dp/B00NLAMS9C/ref=asc_df_B00NLAMS9C/?tag=hyprod-20&linkCode=df0&hvadid=309776868400&hvpos=&hvnetw=g&hvrand=11064455047215980478&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9016050&hvtargid=pla-593018008274&psc=1) | Microcontroller with headers | 1 | $9.99 | $9.99 |
 | [Expansion Shield](https://www.amazon.com/HiLetgo-Expansion-Sensor-Arduino-Duemilanove/dp/B00OLBDXC6/ref=sr_1_17?dchild=1&keywords=arduino+nano+expansion+board&qid=1626820970&sr=8-17)| Shield for Nano | 1 | $5.29 | $5.29 |
 | [Servos](https://www.amazon.com/MG90S-Servo-Motor-Helicopter-Arduino/dp/B07L6FZVT1/ref=sr_1_6?crid=11I9YL8RPQNN0&dchild=1&keywords=mg90s&qid=1626821217&s=toys-and-games&sprefix=mg90s%2Ctoys-and-games%2C173&sr=1-6) | 4 of MG90s metal gear servos | 1 | $15.98 | $15.98 |
-| [Part2](https://www.amazon.com/)| another cool part| 2 | $100.10 | $200.20 |
+| [Long bolt](https://www.boltdepot.com/Product-Details.aspx?product=6380)|M3x10mm socket bolt| 3 | $0.07 | $0.21 |
+| [Short bolt](https://www.boltdepot.com/Product-Details.aspx?product=6379)|M3x8mm socket bolt| 4 | $0.07 | $0.28 |
+| [Nut](https://www.boltdepot.com/Product-Details.aspx?product=4773)|3mm nut| 7 | $0.06 | $0.42 |
+| [Washer](https://www.boltdepot.com/Product-Details.aspx?product=4513)|3mm flat washer| 3 | $0.06 | $0.18 |
 
+### Tools
+There are a few simple tools that you will need to assemble DeltaZ. If you have the proper size metric Allen key, then there is no need to purchase this. The cross wrench works well, but if you are comfortable using (and have) a pair of needle nose pliers, then that will work as well.
+
+| Part (Linked)| Description | Quantity    | Unit Cost | Total Cost |
+|   :----:   |    :----:   |   :----:   |   :----:   |   :----:   |
+| [Allen key](https://www.mcmaster.com/7289A13/) | 2.5 mm hex L-key | 1 | $0.20 | $0.20 |
+| [Mini cross wrinch](https://www.amazon.com/PZRT-Spanner-Titanium-Hexagonal-Maintenance/dp/B08QV51VVC/ref=sr_1_2_sspa?dchild=1&keywords=cross+wrench&qid=1626872992&s=hi&sr=1-2-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUExTzRMMDU5OFM2VkswJmVuY3J5cHRlZElkPUEwODczMDAyMzBSUUJSR1VSM1hNTSZlbmNyeXB0ZWRBZElkPUEwMjUyMjExMVo5VE5RWlFHS1JUUiZ3aWRnZXROYW1lPXNwX2F0ZiZhY3Rpb249Y2xpY2tSZWRpcmVjdCZkb05vdExvZ0NsaWNrPXRydWU=)|M2 M2.5 M3 M4 cross wrench| 1 | $5.99 | $5.99 |
+| [Screw driver](https://www.amazon.com/)|Number 0 Phillips| 1 | $3.34 | $3.34 |
+
+### Optional Parts
+| Part (Linked)| Description | Quantity    | Unit Cost | Total Cost |
+|   :----:   |    :----:   |   :----:   |   :----:   |   :----:   |
+| [Part1](https://www.amazon.com/) | Cool part | 10   | $10.00 | $100.00 |
+| [Part2](https://www.amazon.com/)| another cool part| 2 | $100.10 | $200.20 |
 
 
 ### Optional Parts
