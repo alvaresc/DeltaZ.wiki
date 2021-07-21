@@ -59,7 +59,8 @@ Depending on if you are interested in learning about inputs and sensing, you mak
 | [Potentiometer](https://www.sparkfun.com/products/9806) | 10K trimpot with knob | 1 | $0.95 | $0.95 | - |
 | [10K Resistors](https://www.sparkfun.com/products/14491) | 20 pack of 10K resistors | 1 | $1.20 | $1.20 | Necessary for Photocell and FSR |
 | [Servo Extender](https://www.sparkfun.com/products/15808) | M/F Servo extension cable | 1 | $2.95 | $2.95 | Must Remove Shroud! Route ground, voltage and signal from Arduino to breadboard |
-| [Breadboard](https://www.sparkfun.com/products/12002) | Small breadboard with adhesive | 1 | $4.95 | $4.95 | Recommended for wiring inputs |
+| [Ultrasonic distance sensor](https://www.sparkfun.com/products/15569) | HC-SR04 sensor| 1 | $3.95 | $3.95 | Not an analog input! Will require additional coding/wiring |
+| [Joystick Module](https://www.amazon.com/HiLetgo-Controller-JoyStick-Breakout-Arduino/dp/B00P7QBGD2/ref=sr_1_1_sspa?dchild=1&keywords=Joystick+module&qid=1626893430&sr=8-1-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUEzMjZaOE8xU1FCQ1VWJmVuY3J5cHRlZElkPUExMDIxMDAzRDFMWjFHVTlQWVdKJmVuY3J5cHRlZEFkSWQ9QTAwNDIxODEyTDZQRkY1M0dWM1NOJndpZGdldE5hbWU9c3BfYXRmJmFjdGlvbj1jbGlja1JlZGlyZWN0JmRvTm90TG9nQ2xpY2s9dHJ1ZQ==) | Joystick sensor for ps2 | 1 | $4.89 | $4.89 | - |
 
 
 
