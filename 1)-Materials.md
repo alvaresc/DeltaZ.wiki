@@ -7,6 +7,7 @@ What you will need to make this project happen
       <a href="#BOM">BOM</a>
       <ul>
         <li><a href="#essential-parts">Essential Parts</a></li>
+        <li><a href="#tools">Tools</a></li>
         <li><a href="#optional-parts">Optional Parts</a></li>
       </ul>
     </li>
@@ -32,6 +33,7 @@ There are some parts of the DeltaZ which are essential to the construction and f
 | [Short bolt](https://www.boltdepot.com/Product-Details.aspx?product=6379)|M3x8mm socket bolt| 4 | $0.07 | $0.28 |
 | [Nut](https://www.boltdepot.com/Product-Details.aspx?product=4773)|3mm nut| 7 | $0.06 | $0.42 |
 | [Washer](https://www.boltdepot.com/Product-Details.aspx?product=4513)|3mm flat washer| 3 | $0.06 | $0.18 |
+| **TOTAL**| - |  20 | - | $32.35 |
 
 ### Tools
 There are a few simple tools that you will need to assemble DeltaZ. If you have the proper size metric Allen key, then there is no need to purchase this. The cross wrench works well, but if you are comfortable using (and have) a pair of needle nose pliers, then that will work as well.
@@ -41,6 +43,7 @@ There are a few simple tools that you will need to assemble DeltaZ. If you have 
 | [Allen key](https://www.mcmaster.com/7289A13/) | 2.5 mm hex L-key | 1 | $0.20 | $0.20 |
 | [Mini cross wrinch](https://www.amazon.com/PZRT-Spanner-Titanium-Hexagonal-Maintenance/dp/B08QV51VVC/ref=sr_1_2_sspa?dchild=1&keywords=cross+wrench&qid=1626872992&s=hi&sr=1-2-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUExTzRMMDU5OFM2VkswJmVuY3J5cHRlZElkPUEwODczMDAyMzBSUUJSR1VSM1hNTSZlbmNyeXB0ZWRBZElkPUEwMjUyMjExMVo5VE5RWlFHS1JUUiZ3aWRnZXROYW1lPXNwX2F0ZiZhY3Rpb249Y2xpY2tSZWRpcmVjdCZkb05vdExvZ0NsaWNrPXRydWU=)|M2 M2.5 M3 M4 cross wrench| 1 | $5.99 | $5.99 |
 | [Screw driver](https://www.amazon.com/)|Number 0 Phillips| 1 | $3.34 | $3.34 |
+
 
 ### Optional Parts
 | Part (Linked)| Description | Quantity    | Unit Cost | Total Cost |
