@@ -40,7 +40,7 @@ Downloading Arduino is pretty straightforward. Simply navigate to their [softwar
 
 After this, a .exe file should download to your computer. Just click next through the entire download process and use the defaults. If the download was successful, you should be able to run the Arduino IDE on your computer to being up a "sketch" or code script that looks like this:
 
-<img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/arduino_IDE.PNG" width = "800">
+<img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/arduino_IDE.PNG" width = "400">
 
 Don't let the white space or code scare you off quite yet! I will walk you through how to use this later, and you do not need to write a line of text code if you do not want to. 
 
@@ -49,11 +49,33 @@ If you are experiencing trouble with the download, I would reference [this video
 ### Install CH340 Driver
 The Arduino Nano requires a CH340 driver to be able to connect to board. Your computer may or may not have the drivers already installed. Rather than recreating a manual on how to do this, I reccomend checking out [SparkFun's Manual on installing CH340 Drivers](https://learn.sparkfun.com/tutorials/how-to-install-ch340-drivers#drivers-if-you-need-them). They have all of the information and files that you may need to download for Mac or Windows. 
 
-Note: if you have a Mac, plugging in an Arduino Nano may cause your computer to turn off if the CH340 drivers are not installed correctly. Please verify and install the correct drivers before you plug the Arduino into your computer. 
+Note: if you have a Mac, plugging in an Arduino Nano may cause your computer to turn off if the CH340 drivers are not installed correctly. Please verify and install the correct drivers before you plug the Arduino into your computer. Take note of the port name that your device is connected to.
 
 The SparkFun link above provides information on how to know if you installed the drivers correctly towards the bottom of the page. In summary, you will know that you have completed this step successfully when you are able to plug in your Arduino and have your computer notice it in your list of serial ports.  
 ### Running files on Arduino
+1. The first step to running a file on your Arduino is to first plug in the Arduino using the included USB cable (blue):
 
+<img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/connect.jpg" width = "600">
+
+2. Open up the Arduino IDE so you have a blank sketch that looks like the image of the sketch above.
+
+3. Select the port of the board by selecting Tools->Port and selecting your Arduino (note, it will only appear if you have the correct driver installed).
+
+<img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/selecting_port.png" width = "400">
+
+4. Open the example program Blink by clicking File->Examples->01.Basic->Blink. Arduino has many useful example sketches. I would recommend looking [here](https://www.arduino.cc/en/Tutorial/BuiltInExamples) if you would like to see what other example programs Arduino has. 
+
+<img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/opening_blink.png" width = "400">
+
+5. Upload Blink by clicking the circle with an arrow to the right. Note that the program will be verified (checked to ensure no errors) then it will be uploaded. You you just want to verify the program without uploading, you can click the the circle with a check mark. After you upload the program, one of the LEDs built into the Arduino should begin blinking on for one second and then off for one second.
+
+<img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/upload_verify.PNG" width = "400">
+
+6. Modify and save the code. You can increase the frequency at which the light flashes by changing the delays from 1000 milliseconds to 500 milliseconds. After you upload this, the built in light on the Arduino should begin flashing more quickly than before. Save the sketch by clicking File->Save As. Select the name and location that is convenient for you (I chose modified_blink for my name). Note that Arduino will automatically create a folder for the file that has the exact same name as the sketch. It is essential to have your sketches in a folder with exactly the same name as the sketch. 
+
+<img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/modify_blink.png" width = "400">
+
+Good work, you just uploaded, ran, and modified your first Arduino sketch.
 
 # GUI
 ### Install MATLAB Runtime Compiler
