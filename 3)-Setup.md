@@ -78,7 +78,12 @@ The SparkFun link above provides information on how to know if you installed the
 Good work, you just uploaded, ran, and modified your first Arduino sketch.
 
 # GUI
+In order to run the GUI for DeltaZ, you must have MATLAB Runtime Compiler (MRC) installed on your computer. Although MATLAB is not free, MRC is free. Once you have MRC installed, you should be able to run the DeltaZ GUI.
 ### Install MATLAB Runtime Compiler
+Install MRC by visiting [here](https://www.mathworks.com/products/compiler/matlab-runtime.html). Since I created the GUI on MATLAB 2020b, you must install the version of MRC that corresponds to 2020b
+
+<img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/MRC_download.PNG" width = "800">
+
 ### Running the DeltaZ GUI
 
 # TinkerCAD
