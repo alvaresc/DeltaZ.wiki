@@ -10,7 +10,7 @@ If all of this sounds interesting to you, then you are in the right place. The f
   <ol>
     <li><a href="https://github.com/alvaresc/DeltaZ/wiki/1)-Materials">Materials</a></li>
     <li><a href="https://github.com/alvaresc/DeltaZ/wiki/2)-Building">Building</a></li>
-    <li><a href="https://github.com/alvaresc/DeltaZ/wiki/3)-Software">Software</a></li>
+    <li><a href="https://github.com/alvaresc/DeltaZ/wiki/3)-Setup">Setup</a></li>
     <li><a href="https://github.com/alvaresc/DeltaZ/wiki/4)-Moving">Moving</a></li>
     <li><a href="https://github.com/alvaresc/DeltaZ/wiki/5)-Manipulation">Manipulation</a></li>
     <li><a href="https://github.com/alvaresc/DeltaZ/wiki/6)-Sensing">Sensing</a></li>
