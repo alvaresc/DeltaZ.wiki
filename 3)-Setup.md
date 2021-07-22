@@ -85,7 +85,26 @@ Install MRC by visiting [here](https://www.mathworks.com/products/compiler/matla
 <img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/MRC_version.PNG" width = "800">
 
 ### Running the DeltaZ GUI
-Once you have MRC installed, you can run the compiled version of the GUI by simply running the file [here](https://github.com/alvaresc/DeltaZ/blob/main/GUI/DeltaZ_GUI_Compiled/DeltaZ_GUI.exe)
+1. Once you have MRC installed, you can download the DeltaZ files by navigating to the [main repository page](https://github.com/alvaresc/DeltaZ). Click on the green "Code" button, then click download ZIP.
+
+<img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/download_files.PNG" width = "800">
+
+2. Once the ZIP file downloads, extract all files to a convenient location. Navigate to the folder DeltaZ\Arduino\DeltaZ_communication. Run the DeltaZ_communication.ino (.ino is the file extension for Arduino sketches) file within the DeltaZ_communication folder. A large sketch should open up. Without changing any of the code, upload this file to your Arduino as shown previously. We will talk about the contents of this folder more in later sections. As a preview, the DeltaZ_communication.ino handles the communication with the GUI and controls the movements of the robot. 
+
+3. Plug in your Arduino to your favorite port. 
+
+4. Navigate to the Arduino communications folder DeltaZ-main\GUI\DeltaZ_GUI_Compiled and run the application called DeltaZ_GUI. You computer computer may warn you that it is unsafe. Simply click on run anyway (I promise you that the GUI will not harm your computer). The GUI should pop open and look something like this:
+<img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/opening_gui.png" width = "800">
+
+Also, please be patient with your GUI opening and getting running, it takes a bit of time to get moving. After getting it running, it should respond relatively quickly.
+
+5. Enter the name of your Arduino's COM port in the dialogue box that pops up and click "Okay". Even with no servos attached to your robot, the GUI should function. If you want to see something cool, click "Enable" on the Stick View. Wait a few seconds, and a model of your future DeltaZ will come up. If you click on and drag around the blue dot, you will see the stick view update in real time. Once you build your DeltaZ, it will move with this figure.
+<img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/GUI_running.PNG" width = "800">
+
+
+
+
+
 
 # TinkerCAD
 Note that this is not essential unless you wish to design your own circuits or hardware. 
