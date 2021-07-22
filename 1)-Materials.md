@@ -29,7 +29,7 @@ There are some parts of the DeltaZ which are essential to the construction and f
 |   :----:   |    :----:   |   :----:   |   :----:   |   :----:   |
 | [Arduino Nano](https://www.amazon.com/ATmega328P-Microcontroller-Board-Cable-Arduino/dp/B00NLAMS9C/ref=asc_df_B00NLAMS9C/?tag=hyprod-20&linkCode=df0&hvadid=309776868400&hvpos=&hvnetw=g&hvrand=11064455047215980478&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9016050&hvtargid=pla-593018008274&psc=1) | Microcontroller with headers | 1 | $9.99 | $9.99 |
 | [Expansion Shield](https://www.amazon.com/HiLetgo-Expansion-Sensor-Arduino-Duemilanove/dp/B00OLBDXC6/ref=sr_1_17?dchild=1&keywords=arduino+nano+expansion+board&qid=1626820970&sr=8-17)| Shield for Nano | 1 | $5.29 | $5.29 |
-| [Servos](https://www.amazon.com/MG90S-Servo-Motor-Helicopter-Arduino/dp/B07L6FZVT1/ref=sr_1_6?crid=11I9YL8RPQNN0&dchild=1&keywords=mg90s&qid=1626821217&s=toys-and-games&sprefix=mg90s%2Ctoys-and-games%2C173&sr=1-6) | 4 of MG90s metal gear servos | 1 | $15.98 | $15.98 |
+| [Servos](https://www.amazon.com/MG90S-Servo-Motor-Helicopter-Arduino/dp/B07L6FZVT1/ref=sr_1_6?crid=11I9YL8RPQNN0&dchild=1&keywords=mg90s&qid=1626821217&s=toys-and-games&sprefix=mg90s%2Ctoys-and-games%2C173&sr=1-6) | 4 of MG90s metal gear servos with included hardware | 1 | $15.98 | $15.98 |
 | [Long bolt](https://www.boltdepot.com/Product-Details.aspx?product=6380)|M3x10mm socket bolt| 3 | $0.07 | $0.21 |
 | [Short bolt](https://www.boltdepot.com/Product-Details.aspx?product=6379)|M3x8mm socket bolt| 4 | $0.07 | $0.28 |
 | [Nut](https://www.boltdepot.com/Product-Details.aspx?product=4773)|3mm nut| 7 | $0.06 | $0.42 |
