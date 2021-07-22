@@ -54,15 +54,16 @@ Depending on if you are interested in learning about inputs and sensing, you mak
 | [Breadboard](https://www.sparkfun.com/products/12002) | Small breadboard with adhesive | 1 | $4.95 | $4.95 | Recommended for wiring inputs |
 | [Male to female jumpers](https://www.sparkfun.com/products/9385)| 10 pack M/F | 1 | $4.50 | $4.50 | Useful for routing signals from Arduino to breadboard|
 | [Low profile jumpers](https://www.sparkfun.com/products/124)| 140 pc jumper wire kit | 1 | $5.95 | $5.95 | Useful routing signals neatly on breadboard|
-| [Photocel](https://www.sparkfun.com/products/9088) | Mini Photocell | 1 | $1.50 | $1.50 | Requires 10K resistor |
-| [Force sensitive resistor](https://www.sparkfun.com/products/9375) | 0.5" FSR | 1 | $6.95 | $6.95 | Requires 10K resistor |
-| [Potentiometer](https://www.sparkfun.com/products/9806) | 10K trimpot with knob | 1 | $0.95 | $0.95 | - |
+| [Photocell](https://www.sparkfun.com/products/9088) | Mini Photocell | 1 | $1.50 | $1.50 | Requires 10K resistor, analog input |
+| [Force sensitive resistor](https://www.sparkfun.com/products/9375) | 0.5" FSR | 1 | $6.95 | $6.95 | Requires 10K resistor, analog input |
+| [Potentiometer](https://www.sparkfun.com/products/9806) | 10K trimpot with knob | 1 | $0.95 | $0.95 | Analog input |
 | [10K Resistors](https://www.sparkfun.com/products/14491) | 20 pack of 10K resistors | 1 | $1.20 | $1.20 | Necessary for Photocell and FSR |
 | [Servo Extender](https://www.sparkfun.com/products/15808) | M/F Servo extension cable | 1 | $2.95 | $2.95 | Must Remove Shroud! Route ground, voltage and signal from Arduino to breadboard |
 | [Ultrasonic distance sensor](https://www.sparkfun.com/products/15569) | HC-SR04 sensor| 1 | $3.95 | $3.95 | Not an analog input! Will require additional coding/wiring |
-| [Joystick Module](https://www.amazon.com/HiLetgo-Controller-JoyStick-Breakout-Arduino/dp/B00P7QBGD2/ref=sr_1_1_sspa?dchild=1&keywords=Joystick+module&qid=1626893430&sr=8-1-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUEzMjZaOE8xU1FCQ1VWJmVuY3J5cHRlZElkPUExMDIxMDAzRDFMWjFHVTlQWVdKJmVuY3J5cHRlZEFkSWQ9QTAwNDIxODEyTDZQRkY1M0dWM1NOJndpZGdldE5hbWU9c3BfYXRmJmFjdGlvbj1jbGlja1JlZGlyZWN0JmRvTm90TG9nQ2xpY2s9dHJ1ZQ==) | Joystick sensor for ps2 | 1 | $4.89 | $4.89 | - |
-
-
+| [Joystick Module](https://www.amazon.com/HiLetgo-Controller-JoyStick-Breakout-Arduino/dp/B00P7QBGD2/ref=sr_1_1_sspa?dchild=1&keywords=Joystick+module&qid=1626893430&sr=8-1-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUEzMjZaOE8xU1FCQ1VWJmVuY3J5cHRlZElkPUExMDIxMDAzRDFMWjFHVTlQWVdKJmVuY3J5cHRlZEFkSWQ9QTAwNDIxODEyTDZQRkY1M0dWM1NOJndpZGdldE5hbWU9c3BfYXRmJmFjdGlvbj1jbGlja1JlZGlyZWN0JmRvTm90TG9nQ2xpY2s9dHJ1ZQ==) | Joystick sensor for ps2 | 1 | $4.89 | $4.89 | Analog input |
+| [Colored pencils](https://www.amazon.com/Crayola-68-4112-Colored-Pencils-12-Pack/dp/B009R5RQU6/ref=sr_1_2?dchild=1&keywords=short+colored+pencils&qid=1626959577&sr=8-2) | 12 pack, short Crayola | 1 | $3.29 | $3.29 | For drawing with DeltaZ |
+| [Letter stamps](https://www.amazon.com/gp/product/B0793YCQLH/ref=ppx_yo_dt_b_asin_title_o02_s01?ie=UTF8&psc=1) | Small wooden alphabet stamps | 1 | $7.99 | $7.99 | For stamping with DeltaZ |
+| [Power supply](https://www.amazon.com/ELEGOO-100V-240V-Converter-Adapter-Certificate/dp/B074BRR5YN/ref=sr_1_8?dchild=1&keywords=power+supply+arduino&qid=1626959729&sr=8-8) | Elegoo 9V DC 1A supply | 1 | $7.98 | $7.98 | Necessary for additional current draw |
 
 
 # Filament
