@@ -1,4 +1,4 @@
-Get you on the right track for setting up DetlaZ's software
+Get on the right track for setting up DetlaZ's software.
 
 <!-- TABLE OF CONTENTS -->
 <details open="open">
