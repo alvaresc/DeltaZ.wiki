@@ -99,15 +99,14 @@ Install MRC by visiting [here](https://www.mathworks.com/products/compiler/matla
 Also, please be patient with your GUI opening and getting running, it takes a bit of time to get moving. After getting it running, it should respond relatively quickly.
 
 5. Enter the name of your Arduino's COM port in the dialogue box that pops up and click "Okay". Even with no servos attached to your robot, the GUI should function. If you want to see something cool, click "Enable" on the Stick View. Wait a few seconds, and a model of your future DeltaZ will come up. If you click on and drag around the blue dot, you will see the stick view update in real time. Once you build your DeltaZ, it will move with this figure.
+
 <img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/GUI_running.PNG" width = "800">
 
 
-
-
-
-
 # TinkerCAD
-Note that this is not essential unless you wish to design your own circuits or hardware. 
+TinkerCAD is a free online program by Autodesk. It is really useful and... oh yeah, did I mention it is a free CAD software?! Note that this section is not essential unless you wish to design your own circuits or hardware. In the [Manipulation] section, I will give some instructions on how to use the 3D designs sections of TinkerCAD which I think is really cool. You can also make your own circuits and even code an online verion of an Arduino with the circuits functionality of TinkerCAD. 
 ### Create Account
-### Tutorials 
+Creating an account with TinkerCAD is easy and straightforward. Simply go [here](https://www.tinkercad.com/) and click Join Now. 
 
+### Tutorials 
+If you would like to learn how to do 3D modeling in TinkerCAD, do the tutorials [here](https://www.tinkercad.com/learn/designs). They are called Place it! View it! Move it! Rotate it! There are other tutorials as well if you enjoy working with TankerCAD.
