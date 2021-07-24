@@ -30,8 +30,8 @@ There are some parts of the DeltaZ which are essential to the construction and f
 | [Arduino Nano](https://www.amazon.com/ATmega328P-Microcontroller-Board-Cable-Arduino/dp/B00NLAMS9C/ref=asc_df_B00NLAMS9C/?tag=hyprod-20&linkCode=df0&hvadid=309776868400&hvpos=&hvnetw=g&hvrand=11064455047215980478&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9016050&hvtargid=pla-593018008274&psc=1) | Microcontroller with headers | 1 | $9.99 | $9.99 |
 | [Expansion Shield](https://www.amazon.com/HiLetgo-Expansion-Sensor-Arduino-Duemilanove/dp/B00OLBDXC6/ref=sr_1_17?dchild=1&keywords=arduino+nano+expansion+board&qid=1626820970&sr=8-17)| Shield for Nano | 1 | $5.29 | $5.29 |
 | [Servos](https://www.amazon.com/MG90S-Servo-Motor-Helicopter-Arduino/dp/B07L6FZVT1/ref=sr_1_6?crid=11I9YL8RPQNN0&dchild=1&keywords=mg90s&qid=1626821217&s=toys-and-games&sprefix=mg90s%2Ctoys-and-games%2C173&sr=1-6) | 4 of MG90s metal gear servos with included hardware | 1 | $15.98 | $15.98 |
-| [Long bolt](https://www.boltdepot.com/Product-Details.aspx?product=6380)|M3x10mm socket bolt| 3 | $0.07 | $0.21 |
-| [Medium bolt](https://www.boltdepot.com/Product-Details.aspx?product=6379)|M3x8mm socket bolt| 4 | $0.07 | $0.28 |
+| [10mm bolt](https://www.boltdepot.com/Product-Details.aspx?product=6380)|M3x10mm socket bolt| 3 | $0.07 | $0.21 |
+| [8mm bolt](https://www.boltdepot.com/Product-Details.aspx?product=6379)|M3x8mm socket bolt| 4 | $0.07 | $0.28 |
 | [Nut](https://www.boltdepot.com/Product-Details.aspx?product=4773)|3mm nut| 7 | $0.06 | $0.42 |
 | [Washer](https://www.boltdepot.com/Product-Details.aspx?product=4513)|3mm flat washer| 3 | $0.06 | $0.18 |
 | **TOTAL**| - |  20 | - | $32.35 |
@@ -47,7 +47,7 @@ There are a few simple tools that you will need to assemble DeltaZ. If you have 
 | **TOTAL**| - |  3 | - | $9.53 |
 
 ### Optional Parts
-Depending on if you are interested in learning about inputs and sensing, you make or may not decide to purchase any of the parts from the list. I will provide information about each of the inputs in the [6) Sensing](https://github.com/alvaresc/DeltaZ/wiki/6)-Sensing) section, but you do not need to buy every input device (unless you want to). I would most recommend the potentiometer, force sensitive resistor if you had to only pick two inputs. If you are interested in learning about inputs, I recommend buying, at minimum, a breadboard and the male to female jumper cables. Also, if you plan on adding an additional servo or other high draw elements to your DeltaZ, you must use an external power supply to meet the current demand of your components (the total current draw must be under 0.5A with USB supply or under 1A with external barrel supply). Most of the electronics are linked to Sparkfun, a reputable electronic component distributor. 
+Depending on if you are interested in learning about inputs and sensing, you make or may not decide to purchase any of the parts from the list. I will provide information about each of the inputs in the [6) Sensing](https://github.com/alvaresc/DeltaZ/wiki/6%29-Sensing) section, but you do not need to buy every input device (unless you want to). I would most recommend the potentiometer, force sensitive resistor if you had to only pick two inputs. If you are interested in learning about inputs, I recommend buying, at minimum, a breadboard and the male to female jumper cables. Also, if you plan on adding an additional servo or other high draw elements to your DeltaZ, you must use an external power supply to meet the current demand of your components (the total current draw must be under 0.5A with USB supply or under 1A with external barrel supply). Most of the electronics are linked to Sparkfun, a reputable electronic component distributor. 
 
 | Part (Linked)| Description | Quantity    | Unit Cost | Total Cost | Notes |
 |   :----:   |    :----:   |   :----:   |   :----:   |   :----:   |   :----:   |
