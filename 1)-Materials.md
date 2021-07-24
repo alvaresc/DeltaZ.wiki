@@ -31,7 +31,7 @@ There are some parts of the DeltaZ which are essential to the construction and f
 | [Expansion Shield](https://www.amazon.com/HiLetgo-Expansion-Sensor-Arduino-Duemilanove/dp/B00OLBDXC6/ref=sr_1_17?dchild=1&keywords=arduino+nano+expansion+board&qid=1626820970&sr=8-17)| Shield for Nano | 1 | $5.29 | $5.29 |
 | [Servos](https://www.amazon.com/MG90S-Servo-Motor-Helicopter-Arduino/dp/B07L6FZVT1/ref=sr_1_6?crid=11I9YL8RPQNN0&dchild=1&keywords=mg90s&qid=1626821217&s=toys-and-games&sprefix=mg90s%2Ctoys-and-games%2C173&sr=1-6) | 4 of MG90s metal gear servos with included hardware | 1 | $15.98 | $15.98 |
 | [Long bolt](https://www.boltdepot.com/Product-Details.aspx?product=6380)|M3x10mm socket bolt| 3 | $0.07 | $0.21 |
-| [Short bolt](https://www.boltdepot.com/Product-Details.aspx?product=6379)|M3x8mm socket bolt| 4 | $0.07 | $0.28 |
+| [Medium bolt](https://www.boltdepot.com/Product-Details.aspx?product=6379)|M3x8mm socket bolt| 4 | $0.07 | $0.28 |
 | [Nut](https://www.boltdepot.com/Product-Details.aspx?product=4773)|3mm nut| 7 | $0.06 | $0.42 |
 | [Washer](https://www.boltdepot.com/Product-Details.aspx?product=4513)|3mm flat washer| 3 | $0.06 | $0.18 |
 | **TOTAL**| - |  20 | - | $32.35 |
