@@ -98,11 +98,12 @@ If you have any other 3D printer (either [Bowden or direct drive](https://airwol
 * 0.2 mm layer height
 * All speeds at 25 mm/s
 
-Again I highly reccomend using SainSmart TPU if you are using 1.75 mm filament. [Here is a resource](https://www.sainsmart.com/products/all-colors-tpu-flexible-filament-1-75mm-0-8kg-1-76lb) with some more printing tips for SainSmart TPU
+Again I highly recommend using SainSmart TPU if you are using 1.75 mm filament. [Here is a resource](https://www.sainsmart.com/products/all-colors-tpu-flexible-filament-1-75mm-0-8kg-1-76lb) with some more printing tips for SainSmart TPU. 
+
+Another part that you must check for in your slicing software is that noodles are running through the thin hinges of the part, as shown below. This ensures the delta is printed as one piece. 
+
+You should be able to get your slicing software to send noodles through these thin sections using the soft_delta.stl file. If not, your slicer should certainly be able to work with soft_delta_thick.stl. If you cannot get this to work, please feel free to post something in the discussion page. 
  
-
-
-
 # Assembly
 
 
