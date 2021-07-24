@@ -68,10 +68,11 @@ If you have not 3D printed before, have no fear! I will give you a few resources
 
 As a summary of the above software, here is how 3D printing goes from an engineer's perspective:
 
-1. Understand your design. As an engineer or roboticist, it is important to understand why you are making something before you go into making or designing anything. Always put people at the center of your design process. In particular, consider things such as why someone would need your design and how it will benefit them.  
-2. Create a CAD model. There are many free CAD programs including [Fusion 360](https://www.autodesk.com/products/fusion-360/overview?panel=buy&AID=10282382&PID=8206971&SID=jkp_Cj0KCQjw9O6HBhCrARIsADx5qCQ_YZXj4OcWCRfyLNK-kZwN2qgacRYwS-rKoSqc8JWPcyaD8gQ01j0aAoWIEALw_wcB&cjevent=4dc181d0ecbc11eb81f902420a82b821&mktvar002=afc_us_deeplink&affname=8206971_10282382) (free if you can verify that you are in school) and [TinkerCAD](https://www.tinkercad.com/), a great beginning CAD software. I give a brief intro to using TinkerCAD in section [6) Manipulation](https://github.com/alvaresc/DeltaZ/wiki/5%29-Manipulation). 
-3. Save the CAD model as an .stl file. If you want to learn more about the STL file format, visit [here](https://en.wikipedia.org/wiki/STL_%28file_format%29).
-
+1. **Understand your design.** As an engineer or roboticist, it is important to understand why you are making something before you go into making or designing anything. Always put people at the center of your design process. In particular, consider things such as why someone would need your design and how it will benefit them.  
+2. **Create a CAD model.** There are many free CAD programs including [Fusion 360](https://www.autodesk.com/products/fusion-360/overview?panel=buy&AID=10282382&PID=8206971&SID=jkp_Cj0KCQjw9O6HBhCrARIsADx5qCQ_YZXj4OcWCRfyLNK-kZwN2qgacRYwS-rKoSqc8JWPcyaD8gQ01j0aAoWIEALw_wcB&cjevent=4dc181d0ecbc11eb81f902420a82b821&mktvar002=afc_us_deeplink&affname=8206971_10282382) (free if you can verify that you are in school) and [TinkerCAD](https://www.tinkercad.com/), a great beginning CAD software. I give a brief intro to using TinkerCAD in section [6) Manipulation](https://github.com/alvaresc/DeltaZ/wiki/5%29-Manipulation). 
+3. **Save the CAD model as an .stl file.** If you want to learn more about the STL file format, visit [here](https://en.wikipedia.org/wiki/STL_%28file_format%29).
+4. **Slice the CAD model.** Choose the slicing software of your choice such as [Cura](https://ultimaker.com/software/ultimaker-cura] (my favorite) or [PrusaSlicer](https://www.prusa3d.com/prusaslicer/). The slicing software will generate a path for the 3D printer to travel through and allow you to export the path. [Here](https://www.youtube.com/watch?v=btLCKun-xFQ&list=PLDJMid0lOOYnkcFhz6rfQ6Uj8x7meNJJx&index=6&t=88s) is a reference to learn PrusaSlicer and [here](https://www.youtube.com/watch?v=5w_rukAQ9n8) is a reference to learn Cura. Behind developing a good design, this is the most critical part of 3D printing. Selecting the right settings in your slicing software will make or break your print. 
+5. **Export your sliced model and run on printer.** Don't be afraid if your prints don't work on the first try. Make sure to export the file in the format that is suitable for your printer.
 
 ### Rigid Components
 The components that will be printed from PLA are:
@@ -82,9 +83,25 @@ The components that will be printed from PLA are:
 * Divider
 * Forearm
 
-If you downloaded a ZIP file of all the repository files, then the STLs for these parts are in DeltaZ/CAD/STL/Main Components/. Otherwise, the STL files for these parts can be downloaded individually from GitHub [here](https://github.com/alvaresc/DeltaZ/tree/main/CAD/STL/Main%20Components).
+If you downloaded a ZIP file of all the repository's files, then the STLs for these parts are in the folder, DeltaZ/CAD/STL/Main Components/. Otherwise, the STL files for these parts can be downloaded individually from GitHub [here](https://github.com/alvaresc/DeltaZ/tree/main/CAD/STL/Main%20Components). If you wish you modify the parts, the Fusion 360 project file is [here](https://github.com/alvaresc/DeltaZ/blob/main/CAD/Fusion/deltaz_assembly.f3z). 
+
+I do not have any special recommendations for your PLA print settings, and I do not foresee you having too much trouble with printing these parts. All 6 parts listed above are able to print without support material. Your biggest challenge will be the top of the three arches on the Body. To get this to print well, I would recommend using a layer height of 0.1 mm (if you have the time). If not, a layer height of 0.2 mm with 20% infill will give great results. I like to use adhesion (or brim) to adhere the legs to the baseplate since they are so tall. Other than that, I recommend just use default slicer settings for PLA. 
 
 ### Soft Delta
+The Soft Delta is printed from TPU 95A which is a flexible material. 3D printing this part requires a bit more attention to detail, but with some persistence (and some luck), you will be able to successfully print TPU (even if you have a Bowden drive printer).
+
+If you have an Ultimaker, you are in luck, because Cura's default settings for TPU work pretty well. In particular, I would reccomend using adhesion, 20% infill with cross 3D pattern, and 0.2 mm layer height. Also, the 2.85mm filament for the Ultimaker is stiffer than the 1.75 mm filament of other printers, so the filament travels through the feed tube more easily. 
+
+If you have any other 3D printer (either [Bowden or direct drive](https://airwolf3d.com/comparing-bowden-vs-direct-drive-3d-printer/)), then you will need to adjust a few of your printer's settings. The name of the game with printing with TPU is slow and steady. Here is a summary of the critical settings that I used to find success with a [Prusa Mini+](https://www.prusa3d.com/original-prusa-mini/) Bownden drive printer:
+* Extrusion Temp: 220 °C
+* Bed temp: 65 °C 
+* 0.2 mm layer height
+* All speeds at 25 mm/s
+
+Again I highly reccomend using SainSmart TPU if you are using 1.75 mm filament. [Here is a resource](https://www.sainsmart.com/products/all-colors-tpu-flexible-filament-1-75mm-0-8kg-1-76lb) with some more printing tips for SainSmart TPU
+ 
+
+
 
 # Assembly
 
