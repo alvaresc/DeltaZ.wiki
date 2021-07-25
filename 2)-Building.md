@@ -62,7 +62,7 @@ All of the parts and tools correspond to the names in the tables below.
 | C | Screw Driver | #0 screw driver | 1 |
 
 # 3D Printing
-If you have not 3D printed before, have no fear! I will give you a few resources and tips that will help you get on your way. If you are familiar with 3D printing, I would recommend going onto the Rigid Components sections. 
+If you have not 3D printed before, have no fear! I will give you a few resources and tips that will help you get on your way. If you are familiar with 3D printing, I would recommend going onto the Rigid Components sections. If you do not have access to a 3D printer, then I would recommend using the 3D printing service, [Craftcloud](https://craftcloud3d.com/material/offer). On Cloudcraft, you will need to upload the SLT files for the parts you would like to have printed and select the correct material (PLA for all parts except the Soft Delta which is made from TPU).
 
 [3D Now](https://www.youtube.com/watch?v=GJ98Lydc54k&t=0s) gives an awesome intro to what 3D printing is, the ideas behind it, and other useful information. [This](https://www.youtube.com/watch?v=OomRF6pKh2k) is another awesome intro video for 3D printing. Thomas Sanladerer has a [10 part 3D printing basics video series](https://www.youtube.com/playlist?list=PLDJMid0lOOYnkcFhz6rfQ6Uj8x7meNJJx) that is well done, particularly Ep6 about slicing software. 
 
@@ -97,12 +97,15 @@ If you have any other 3D printer (either [Bowden or direct drive](https://airwol
 * Bed temp: 65 °C 
 * 0.2 mm layer height
 * All speeds at 25 mm/s
+* Extrusion multiplier: 1.15
 
 Again I highly recommend using SainSmart TPU if you are using 1.75 mm filament. [Here is a resource](https://www.sainsmart.com/products/all-colors-tpu-flexible-filament-1-75mm-0-8kg-1-76lb) with some more printing tips for SainSmart TPU. 
 
-Another part that you must check for in your slicing software is that noodles are running through the thin hinges of the part, as shown below. This ensures the delta is printed as one piece. 
+Another part that you must check for in your slicing software before printing the Soft Delta is that noodles are running through the thin hinges of the part, as shown below. This ensures the delta is printed as one piece. 
 
-You should be able to get your slicing software to send noodles through these thin sections using the soft_delta.stl file. If not, your slicer should certainly be able to work with soft_delta_thick.stl. If you cannot get this to work, please feel free to post something in the discussion page. 
+<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/noodles.PNG" width="800">
+
+You should be able to get your slicing software to send noodles through these thin sections using the soft_delta.stl file. If not, your slicer should certainly be able to work with soft_delta_thick.stl. If you cannot get this to work, please feel free to post something in the discussion page (or outsource your TPU print to [Craftcloud](https://craftcloud3d.com/material/offer)). 
  
 # Assembly
 
