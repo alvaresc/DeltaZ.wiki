@@ -184,7 +184,7 @@ Here is how I tightened the bolts using the Allen Key and Cross Wrench
 <img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/run_legs.jpg" width="500">
 
 18. **Screw the legs to the Body.** I recommend tightening the legs gradually. Tighten the first leg a bit, then the second leg, then the third leg, then repeat until all legs are secure. 
-<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/add_cap.jpg" width="500">
+<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/legs_attached.jpg" width="500">
 
 
 
