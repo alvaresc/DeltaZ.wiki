@@ -18,8 +18,33 @@ We will first get DeltaZ moving with its GUI. Before we run any code, I want to 
 |Delta Object|
 |  :------  |
 |<ul>**What the Delta knows:**<li>θ1, θ2, θ3</li> <li>x0, y0, z0</li> <li>servo1, servo2, servo3</li><li>Workspace size</li><li>Physical parameters of robot</li></ul>|
-|<ul>**What the Delta can do:**<li>goHome()</li> <li>goToAngle(x, y, z)</li> <li>setupMotors(pin1, pin2, pin3)</li><li>setupMotors(pin1, pin2, pin3)</li><li>reportPosition()</li><li>reportAngles()</li><li>testInWorkSpace(x, y, z)</li></ul>|
+|<ul>**What the Delta can do:**<li>goHome()</li> <li>goToAngle(x, y, z)</li> <li>setupMotors(pin1, pin2, pin3)</li><li>setupMotors(pin1, pin2, pin3)</li><li>reportPosition()</li><li>reportAngles()</li><li>testInWorkSpace(x, y, z)</li><li>Calculate forward and inverse kinematics</li></ul>|
 
+You do not need to understand what each of these properties is yet and how to use all of the methods (If you do, the [DeltaRobot.cpp](https://github.com/alvaresc/DeltaZ/blob/main/Arduino/DeltaZ_communication/DeltaRobot.cpp) file has further information and comments). What you should know is that the Arduino will run a sketch that has a Delta object. The code that runs on the Arduino also handles messages which are sent through the serial port of the the Arduino via simple messages (think GOTO X Y Z or HOME). On its own, the Delta_communications.ino file will just sit there idle. 
+
+What we need is something to communicate with the Delta_communications.ino file. This is exactly what the GUI does! The GUI is located in DeltaZ\GUI\DeltaZ_GUI_Compiled (or [here](https://github.com/alvaresc/DeltaZ/blob/main/GUI/DeltaZ_GUI_Compiled/DeltaZ_GUI.exe) if you did not download the repository as a ZIP). You will run the GUI on your computer. The GUI has a lot of cool functionalities such as an XY slider and stick model which we will talk about more later. When using these parts of the GUI, the GUI sends messages to Arduino via the "serial port". Think of the serial port as a walkie talkie. The GUI will send a message on the walkie talkie to the Arduino, and then the Arduino will hear the message and then do whatever the message said. Then, the Arduino will send another message back to the GUI saying that the task is complete. In summary, here is how the GUI and Arduino tag team to make your DeltaZ move:
+
+<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/software_setup.PNG" width="1000">
+
+So now that you have an understand of what is going on with the pipes of the software, it is time to run some code. Run DeltaZ_communication.ino on the Arduino (while the file is in a folder called DeltaZ_communication that contains the other two DeltaRobot files mentioned above). If you have set this up correctly, when you open DeltaZ_communication.ino, it will look like this (notice you have three tabs on top, DeltaZ_communcation, DeltaRobot.cpp, and DeltaRobot.h). 
+
+<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/running_communications.PNG" width="500">
+
+Upload DeltaZ_communcation.ino to the Arduino. Note that it may move sporadically while uploading (this is okay since the delta is flexible). After uploading, the robot should go to its home position where all of the forearms are parallel to the ground.
+
+Next, you will want to run DeltaZ_GUI.exe. When the program opens (be patient, it may take a moment), you will need to type the name of the serial port that your Arduino is connected to. After this, you are ready to move the robot. Let me walk you through how to move the robot with the GUI. I will explain more functions of the GUI in the next section as well. 
+
+First off, I would recommend setting your delta up so the front dimple is facing you. This makes moving the robot much more intuitive. The image below shows the coordinate axis that DeltaZ knows. 
+
+<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/delta_coorinate_axis.PNG" width="500">
+
+Note that (x,y,z) = (0,0,0) is right in the middle of the servo motors. The Delta must be at a negative z-height. As the robot's end-effector moves down, it will be at a more negative z-height (i.e. z=-35 is the max height of the end-effector and -75 is the lowest the end-effector can travel).
+
+You can change the XY position of the robot by clicking and dragging the blue dot in the Teleoperate-Position Panel. You can adjust the z-height of the robot by adjusting the Z position slider. 
+
+I recommend enabling the 3D Model (it may take a few moments to start up). This will show you a model of what your physical robot should be doing as you move it. 
+
+If you ever get your DeltaZ in a weird position or just need to reset, you can always click on the Home button in the upper right corner to take the robot to its neutral position. 
 
 
 
