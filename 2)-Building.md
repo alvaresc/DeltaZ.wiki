@@ -17,11 +17,7 @@ BOM + shopping links as well as assembly/printing instructions
     </li>
     <li>
       <a href="#assembly">Assembly</a>
-    </li>
-    <li>
-      <a href="#wiring">Wiring</a>
-    </li>
-    
+    </li>   
   </ol>
 </details>
 
@@ -59,7 +55,7 @@ All of the parts and tools correspond to the names in the tables below.
 |   :----:   |   :----:   |    :----:   |   :----:   |
 | A | Cross Wrench| Tighten Nuts | 1 |
 | B | Allen Key | 2.5mm hex | 1 |
-| C | Screw Driver | #0 screw driver | 1 |
+| C | Screwdriver | #0 screwdriver | 1 |
 
 # 3D Printing
 If you have not 3D printed before, have no fear! I will give you a few resources and tips that will help you get on your way. If you are familiar with 3D printing, I would recommend going onto the Rigid Components sections. If you do not have access to a 3D printer, then I would recommend using the 3D printing service, [Craftcloud](https://craftcloud3d.com/material/offer). On Cloudcraft, you will need to upload the SLT files for the parts you would like to have printed and select the correct material (PLA for all parts except the Soft Delta which is made from TPU).
@@ -108,7 +104,87 @@ Another part that you must check for in your slicing software before printing th
 You should be able to get your slicing software to send noodles through these thin sections using the soft_delta.stl file. If not, your slicer should certainly be able to work with soft_delta_thick.stl. If you cannot get this to work, please feel free to post something in the discussion page (or outsource your TPU print to [Craftcloud](https://craftcloud3d.com/material/offer)). 
  
 # Assembly
+1. **Plug Nano into Expansion Board**
+<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/nano_on_expansion.jpg" width="500">
+
+2. **Set the servos to 90 degrees.** Do this by connecting three servos to the Expansion Board on rows 9, 10, and 11. Open up a new sketch, and paste the code below into the sketch (without modification). Plug the Nano into your computer. Then, save the sketch in a convenient location and run it by uploading it to the Arduino. If you have not yet installed the CH340 drivers or setup Arduino, please reference the Arduino section of [3) Setup](https://github.com/alvaresc/DeltaZ/wiki/3%29-Setup). If you are curious what the code below does, I have added comments to the file [here](https://github.com/alvaresc/DeltaZ/blob/main/Arduino/setup_servos/setup_servos.ino). If successful, you should hear the servos move to 90 degrees. 
+<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/servos_to_90_v3.PNG" width="700">
+
+```
+#include <Servo.h> 
+Servo servo1;  
+Servo servo2;
+Servo servo3;
+
+void setup() {
+ servo1.attach(9);
+ servo2.attach(10);
+ servo3.attach(11);
+ servo1.write(90);
+ servo2.write(90);
+ servo3.write(90);
+}
+
+void loop() {
+  // do nothing
+}
+```
+
+3. **Press the Forearms onto the Servos.** This should be a tight fit and may take some wiggling. It is key that all Forearms are orientated exactly the same as shown in the image below. The servo should be approximately 90 degreed to the forearm. 
+<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/press_on_servo_v2.PNG" width="500">
+
+4. **Secure the Forearms onto the Servos with the Servo Screws.** Use the Screwdriver to do this. Ensure that the servos are still plugged into the Expansion board during this step. 
+<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/servo_screw.jpg" width="500">
+<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/servos_with_forearm.jpg" width="500">
+
+5. **Unplug the servos from the Expansion Board and unplug the Nano from the USB.**
+
+6. **Place the Servos in the Body.** Ensure the cables on the Servos are pointing down, but are routed into the Body, as shown below.
+<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/servos_in_body.jpg" width="500">
+
+7. **Secure the Servos with the Self Tapping Screws.** Use the Screwdriver to do this.
+<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/screw_servos_to_body.jpg" width="500">
+
+8. **Bolt Expansion Board onto Divider.** Use four of the 10mm Screws and four Nuts to do this. Use a Cross wrench (or pliers) to hold the nut and use the Allen Key to tighten. 
+<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/expansion_on_divider.jpg" width="500">
+<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/expansion_on_divider_back.jpg" width="300">
+
+Here is how I tightened the bolts using the Allen Key and Cross Wrench 
+
+<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/using_cross_wrench.jpg" width="500">
+
+9. **Place the divider in the Body.** Route the cables as shown.
+
+<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/add_divider_to_body.jpg" width="500">
+
+10. **Screw the Divider to the Body.** Use four of the Self Tapping Screws and the Screwdriver. Ensure that the USB port on the Nano is facing towards the side of the Body with two holes. 
+<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/screw_divider_to_body.jpg" width="500">
+
+11. **Connect the Servos.** The key to this step is to first orient the body so that the dimple is facing you. Then, wire the servos according to the picture below.
+<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/wiring.PNG" width="700">
+
+12. **Screw on the Cap.** 
+<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/add_cap.jpg" width="500">
+
+13. **Add Nuts to the Forearms.** Flip the robot over and drop the nuts in the slot in the forearm as shown by the red arrows below. 
+<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/add_nuts_v2.PNG" width="600">
+
+14. **Add Washers to each of the three 10mm Screws.** 
+<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/washers_on.jpg" width="500">
+
+15. **Place 10mm Screws with Washers into Soft Delta.** Orient the screws as shown below.
+<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/screws_in_delta.jpgwidth="500">
+
+16. **Attach the Soft Delta to the Forearms.** Use the Allen Key for this. Ensure that the flat section of the Soft Delta legs are flush with the Forearms.
+<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/tighten_delta.jpg" width="500">
+<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/attached_delta.jpg" width="400">
+
+
+17. **Put Legs through Base.** Orient the Legs so the wide lip on the Legs catches on the lip on the Base.
+<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/run_legs.jpg" width="500">
+
+18. **Screw the legs to the Body.** I recommend tightening the legs gradually. Tighten the first leg a bit, then the second leg, then the third leg, then repeat until all legs are secure. 
+<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/add_cap.jpg" width="500">
 
 
 
-# Wiring
