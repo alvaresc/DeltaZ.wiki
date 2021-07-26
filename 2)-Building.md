@@ -157,7 +157,7 @@ Here is how I tightened the bolts using the Allen Key and Cross Wrench
 
 <img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/add_divider_to_body.jpg" width="500">
 
-10. **Screw the Divider to the Body.** Use four of the Self Tapping Screws and the Screwdriver. Ensure that the USB port on the Nano is facing towards the side of the Body with two holes. 
+10. **Screw the Divider to the Body.** Use three of the Self Tapping Screws and the Screwdriver. Ensure that the USB port on the Nano is facing towards the side of the Body with two holes. 
 <img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/screw_divider_to_body.jpg" width="500">
 
 11. **Connect the Servos.** The key to this step is to first orient the body so that the dimple is facing you. Then, wire the servos according to the picture below.
@@ -173,7 +173,7 @@ Here is how I tightened the bolts using the Allen Key and Cross Wrench
 <img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/washers_on.jpg" width="500">
 
 15. **Place 10mm Screws with Washers into Soft Delta.** Orient the screws as shown below.
-<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/screws_in_delta.jpgwidth="500">
+<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/screws_in_delta.jpg" width="500">
 
 16. **Attach the Soft Delta to the Forearms.** Use the Allen Key for this. Ensure that the flat section of the Soft Delta legs are flush with the Forearms.
 <img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/tighten_delta.jpg" width="500">
