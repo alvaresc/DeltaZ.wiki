@@ -58,7 +58,16 @@ Before we get into some awesome robot math, I want to make sure that we are on t
 
 <img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/label_joint_angles.PNG" width="500">
 
-If you would like to learn more about forward and inverse kinematics (or even dive into cool topics such as robot dynamics, control, or planning, then I would check out [Sicilano's Robotics: Modeling, Planning and Control](https://link.springer.com/content/pdf/10.1007%2F978-1-84628-642-1.pdf).
+Lets us also define where the end-effector is in space (x0, y0, z0), relative to an origin (position x=0, y=0, z=0). The image below shows where the origin is located on the robot and how the end-effector is labeled.
+
+<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/label_end_effector_position.PNG" width="500">
+
+### Forward Kinematics
+Let's consider a simple robot arm that has one motor and one arm that is 1 meter long. We would like to know where the end-effector of the robot is with respect to its base. The only information that we know is what angle the robot is at relative to the ground. 
+
+
+
+If you would like to learn more about forward and inverse kinematics (or even dive into cool topics such as robot dynamics, control, or planning, then I would check out [Sicilano's Robotics: Modeling, Planning and Control](https://link.springer.com/content/pdf/10.1007%2F978-1-84628-642-1.pdf). [Here](https://www.youtube.com/watch?v=VjsuBT4Npvk) is a video that does a pretty good job introducing FK and IK as well as DH parameters that can be used with more complex robots.
 # Workspace
 
 # Special Functions
