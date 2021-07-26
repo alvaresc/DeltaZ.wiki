@@ -6,7 +6,6 @@ Explain how to get robot moving
   <ol>
     <li><a href="#first-movements">First Movements</a></li>
     <li><a href="#forward-and-inverse-kinematics">Forward and Inverse Kinematics</a></li>
-    <li><a href="#workspace">Workspace</a></li>
     <li><a href="#special-functions">Special Functions</a></li>
     <li><a href="#videos-of-other-manipulators">Videos of Other Manipulators</a></li>
   </ol>
@@ -50,13 +49,15 @@ Have fun playing! We will review the other functionalities of the DeltaZ in the 
 
 # Forward and Inverse Kinematics
 Before we get into some awesome robot math, I want to make sure that we are on the same page with a few terms:
-* **End-effector**: this is the part of the robot that actually does the required task of the robot. As a roboticist we care about the location (in x, y, and z coordinates) of the end-effector because that is the part of the robot that will do useful work. On DeltaZ, I would consider the the lower triangle of the robot and anything attached to this part to be the end-effector, as shown below.  
+* **End-effector:** this is the part of the robot that actually does the required task of the robot. As a roboticist we care about the location (in x, y, and z coordinates) of the end-effector because that is the part of the robot that will do useful work. On DeltaZ, I would consider the the lower triangle of the robot and anything attached to this part to be the end-effector, as shown below.  
 
 <img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/end-effector.PNG" width="500">
 
 * **Joint Angles:** for DeltaZ, the joint angles of the robot are the angles of the forearms with respect to the ground, as shown below:
 
 <img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/label_joint_angles.PNG" width="500">
+
+* **Workspace:** this is the location where the end effector of the robot can access. For DeltaZ, the workspace of the workspace is the cylinder diretly 
 
 Lets us also define where the end-effector is in space (x0, y0, z0), relative to an origin (position x=0, y=0, z=0). The image below shows where the origin is located on the robot and how the end-effector is labeled.
 
@@ -68,7 +69,6 @@ Let's consider a simple robot arm that has one motor and one arm that is 1 meter
 
 
 If you would like to learn more about forward and inverse kinematics (or even dive into cool topics such as robot dynamics, control, or planning, then I would check out [Sicilano's Robotics: Modeling, Planning and Control](https://link.springer.com/content/pdf/10.1007%2F978-1-84628-642-1.pdf). [Here](https://www.youtube.com/watch?v=VjsuBT4Npvk) is a video that does a pretty good job introducing FK and IK as well as DH parameters that can be used with more complex robots.
-# Workspace
 
 # Special Functions
 (For more advanced users)
