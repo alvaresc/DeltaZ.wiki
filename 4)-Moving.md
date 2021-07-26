@@ -17,7 +17,7 @@ We will first get DeltaZ moving with its GUI. Before we run any code, I want to 
 
 |Delta Object|
 |  :------  |
-|<ul>**What the Delta knows:**<li>θ1, θ2, θ3</li> <li>x0, y0, z0</li> <li>servo1, servo2, servo3</li></ul>|
+|<ul>**What the Delta knows:**<li>θ1, θ2, θ3</li> <li>x0, y0, z0</li> <li>servo1, servo2, servo3</li><li>Workspace size</li><li>Physical parameters of robot</li></ul>|
 |<ul>**What the Delta can do:**<li>goHome()</li> <li>goToAngle(x, y, z)</li> <li>setupMotors(pin1, pin2, pin3)</li><li>setupMotors(pin1, pin2, pin3)</li><li>reportPosition()</li><li>reportAngles()</li><li>testInWorkSpace(x, y, z)</li></ul>|
 
 
