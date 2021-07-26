@@ -46,7 +46,7 @@ I recommend enabling the 3D Model (it may take a few moments to start up). This 
 
 If you ever get your DeltaZ in a weird position or just need to reset, you can always click on the Home button in the upper right corner to take the robot to its neutral position. 
 
-
+Have fun playing! We will review the other functionalities of the DeltaZ in the next few section. I recommend familiarizing yourself with how the robot moves before going onto the next section. 
 
 # Forward and Inverse Kinematics
 
