@@ -13,14 +13,14 @@ Explain how to get robot moving
 </details>
 
 # First Movements
-We will first get DeltaZ moving with its GUI. Before we run any code, I want to give a brief overview of how the code is setup and where it is run. On the Arduino, you will run the file, DeltaZ_communication.ino, on the Arduino. If you downloaded the repository as recommended in [3) Setup](https://github.com/alvaresc/DeltaZ/wiki/3%29-Setup), this file is in DeltaZ\Arduino\DeltaZ_communication. Within this folder, there should be three files, DeltaRobot.cpp, DeltaRobot.h, and DeltaZ_communcation.ino. You must have all three of these files in the DeltaZ_communcation folder for the code to function. DeltaRobot is a library which contains the code to create a Delta object ([here](https://www.youtube.com/watch?v=SiBw7os-_zI) is a link to learn more about object oriented programing if you are interested! Also [freeCodeCamp](https://www.freecodecamp.org/) is an awesome resource to learn how to code). Essentially a Delta object has information, or properties, such as where the end-effector of the robot is, the joint angles of the robot, and anything else that would be important for a Delta to know. The Delta object can also do things with its methods, or functions. A summary of what the Delta knows and can do is given below.
+We will first get DeltaZ moving with its GUI. Before we run any code, I want to give a brief overview of how the code is setup and where it is run. On the Arduino, you will run the file, DeltaZ_communication.ino. If you downloaded the repository as recommended in [3) Setup](https://github.com/alvaresc/DeltaZ/wiki/3%29-Setup), this file is in DeltaZ\Arduino\DeltaZ_communication. Within this folder, there should be three files, DeltaRobot.cpp, DeltaRobot.h, and DeltaZ_communcation.ino. You must have all three of these files in the DeltaZ_communcation folder for the code to function. DeltaRobot is a library which contains the code to create a Delta object ([here](https://www.youtube.com/watch?v=SiBw7os-_zI) is a link to learn more about object oriented programing if you are interested! Also [freeCodeCamp](https://www.freecodecamp.org/) is an awesome resource to learn how to code). Essentially a Delta object has information, or properties, such as where the end-effector of the robot is, the joint angles of the robot, and anything else that would be important for a Delta to know. The Delta object can also do things with its methods, or functions. A summary of what the Delta knows and can do is given below.
 
 |Delta Object|
 |  :------  |
 |<ul>**What the Delta knows:**<li>θ1, θ2, θ3</li> <li>x0, y0, z0</li> <li>servo1, servo2, servo3</li><li>Workspace size</li><li>Physical parameters of robot</li></ul>|
 |<ul>**What the Delta can do:**<li>goHome()</li> <li>goToAngle(x, y, z)</li> <li>setupMotors(pin1, pin2, pin3)</li><li>setupMotors(pin1, pin2, pin3)</li><li>reportPosition()</li><li>reportAngles()</li><li>testInWorkSpace(x, y, z)</li><li>Calculate forward and inverse kinematics</li></ul>|
 
-You do not need to understand what each of these properties is yet and how to use all of the methods (If you do, the [DeltaRobot.cpp](https://github.com/alvaresc/DeltaZ/blob/main/Arduino/DeltaZ_communication/DeltaRobot.cpp) file has further information and comments). What you should know is that the Arduino will run a sketch that has a Delta object. The code that runs on the Arduino also handles messages which are sent through the serial port of the the Arduino via simple messages (think GOTO X Y Z or HOME). On its own, the Delta_communications.ino file will just sit there idle. 
+You do not need to understand what each of these properties are and how to use all of the methods (if you want to learn more about the methods, the [DeltaRobot.cpp](https://github.com/alvaresc/DeltaZ/blob/main/Arduino/DeltaZ_communication/DeltaRobot.cpp) file has further information and comments). What you should know is that the Arduino will run a sketch that creates a Delta object. The code that runs on the Arduino also handles messages which are sent through the serial port of the the Arduino via simple messages (think GOTO X Y Z or HOME). If you run the Delta_communications.ino file on the DeltaZ, the robot will simply move to its home position and sit there idle waiting for incoming messages. 
 
 What we need is something to communicate with the Delta_communications.ino file. This is exactly what the GUI does! The GUI is located in DeltaZ\GUI\DeltaZ_GUI_Compiled (or [here](https://github.com/alvaresc/DeltaZ/blob/main/GUI/DeltaZ_GUI_Compiled/DeltaZ_GUI.exe) if you did not download the repository as a ZIP). You will run the GUI on your computer. The GUI has a lot of cool functionalities such as an XY slider and stick model which we will talk about more later. When using these parts of the GUI, the GUI sends messages to Arduino via the "serial port". Think of the serial port as a walkie talkie. The GUI will send a message on the walkie talkie to the Arduino, and then the Arduino will hear the message and then do whatever the message said. Then, the Arduino will send another message back to the GUI saying that the task is complete. In summary, here is how the GUI and Arduino tag team to make your DeltaZ move:
 
@@ -49,7 +49,16 @@ If you ever get your DeltaZ in a weird position or just need to reset, you can a
 Have fun playing! We will review the other functionalities of the DeltaZ in the next few section. I recommend familiarizing yourself with how the robot moves before going onto the next section. 
 
 # Forward and Inverse Kinematics
+Before we get into some awesome robot math, I want to make sure that we are on the same page with a few terms:
+* **End-effector**: this is the part of the robot that actually does the required task of the robot. As a roboticist we care about the location (in x, y, and z coordinates) of the end-effector because that is the part of the robot that will do useful work. On DeltaZ, I would consider the the lower triangle of the robot and anything attached to this part to be the end-effector, as shown below.  
 
+<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/end-effector.PNG" width="500">
+
+* **Joint Angles:** for DeltaZ, the joint angles of the robot are the angles of the forearms with respect to the ground, as shown below:
+
+<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/label_joint_angles.PNG" width="500">
+
+If you would like to learn more about forward and inverse kinematics (or even dive into cool topics such as robot dynamics, control, or planning, then I would check out [Sicilano's Robotics: Modeling, Planning and Control](https://link.springer.com/content/pdf/10.1007%2F978-1-84628-642-1.pdf).
 # Workspace
 
 # Special Functions
