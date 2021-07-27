@@ -133,5 +133,14 @@ Also, there is an awesome online calculator for delta-style robots like DeltaZ [
 
 # Special Functions
 (For more advanced users)
+If you want to practice your text coding abilities, then this section is for you! If it isn't your time to do text coding, then that is okay, you can just skip this section. 
+
+You will notice that there Special Functions panel on the GUI has four buttons that call four different special functions as shown below.   
+
+<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/special_functions_panel.PNG" width="200">
+
+You are able to write your own functions in the DeltaZ_communication.ino script. To do this:
+1. Open up DeltaZ_communication.ino (which should be in a folder called DeltaZ_communication and with the two DeltaRobot files). 
+2. Navigate to the section of the document 
 
 # Videos of Other Manipulators
