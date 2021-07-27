@@ -5,12 +5,13 @@ Explain how to get robot moving
   <summary>Contents</summary>
   <ol>
     <li><a href="#first-movements">First Movements</a></li>
-    <li><a href="#forward-and-inverse-kinematics">Forward and Inverse Kinematics</a></li>
+    <li><a href="#forward-and-inverse-kinematics">Forward and Inverse Kinematics</a>
       <ul>
         <li><a href="#forward-kinematics-example">Forward Kinematics Example</a></li>
         <li><a href="#inverse-kinematics-example">Inverse Kinematics Example</a></li>
         <li><a href="#forward-and-inverse-kinematics-of-deltaz">Forward and Inverse Kinematics of DeltaZ</a></li>
       </ul>
+    </li>
     <li><a href="#special-functions">Special Functions</a></li>
     <li><a href="#videos-of-other-manipulators">Videos of Other Manipulators</a></li>
   </ol>
