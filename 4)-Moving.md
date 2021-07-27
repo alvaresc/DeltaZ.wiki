@@ -23,7 +23,7 @@ We will first get DeltaZ moving with its GUI. Before we run any code, I want to 
 |Delta Object|
 |  :------  |
 |<ul>**What the Delta knows:**<li>θ1, θ2, θ3</li> <li>x0, y0, z0</li> <li>servo1, servo2, servo3</li><li>Workspace size</li><li>Physical parameters of robot</li></ul>|
-|<ul>**What the Delta can do:**<li>goHome()</li> <li>goToAngle(x, y, z)</li> <li>setupMotors(pin1, pin2, pin3)</li><li>setupMotors(pin1, pin2, pin3)</li><li>reportPosition()</li><li>reportAngles()</li><li>testInWorkSpace(x, y, z)</li><li>Calculate forward and inverse kinematics</li></ul>|
+|<ul>**What the Delta can do:**<li>goHome()</li> <li>goTo(x, y, z)</li> <li>goToAngle(θ1, θ2, θ3)</li> <li>setupMotors(pin1, pin2, pin3)</li><li>setupMotors(pin1, pin2, pin3)</li><li>reportPosition()</li><li>reportAngles()</li><li>testInWorkSpace(x, y, z)</li><li>Calculate forward and inverse kinematics</li></ul>|
 
 You do not need to understand what each of these properties are and how to use all of the methods (if you want to learn more about the methods, the [DeltaRobot.cpp](https://github.com/alvaresc/DeltaZ/blob/main/Arduino/DeltaZ_communication/DeltaRobot.cpp) file has further information and comments). What you should know is that the Arduino will run a sketch that creates a Delta object. The code that runs on the Arduino also handles messages which are sent through the serial port of the the Arduino via simple messages (think GOTO X Y Z or HOME). If you run the Delta_communications.ino file on the DeltaZ, the robot will simply move to its home position and sit there idle waiting for incoming messages. 
 
@@ -141,6 +141,37 @@ You will notice that there Special Functions panel on the GUI has four buttons t
 
 You are able to write your own functions in the DeltaZ_communication.ino script. To do this:
 1. Open up DeltaZ_communication.ino (which should be in a folder called DeltaZ_communication and with the two DeltaRobot files). 
-2. Navigate to the section of the document 
+2. Navigate to the section of the document that looks like this
+
+<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/special_functions_in_code.PNG" width="400">
+
+3. Add your own code to make the robot move or do anything that you like. 
+
+You will see that for SF1, I programmed the robot to move in a circle. Some functions that may be useful for you are goTo(x, y, z), goToAngle(θ1, θ2, θ3), or goHome(). These functions will automatically update the GUI after they run. They also will not allow the robot to move to a position outside of the robot's workspace. If you aren't confident in the Syntax of Arduino, this is a [good video](https://www.youtube.com/watch?v=QO_Jlz1qpDw), and here is the [Arduino documentation](https://www.arduino.cc/reference/en/). 
+
+Run your function by first closing the GUI, uploading your code to the Arduino, and then cliking on the special function that you would like to run. 
+
+Alternatively, you can close the GUI and then upload the modified DeltaZ_communication.ino to the Arduino. Then open up the serial monitor by clicking the magnifying glass in the upper corner of the GUI. Then, run your function by typing SF1, SF2, SF3, or SF4 in the entry box then clicking send as shown below.
+
+<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/special_function_serial_monitor.PNG" width="400">
+
+I prefer to run the special functions via the serial monitor because you are able to use print statements to debug your code (i.e. Serail.println("Print something")).
+
+Good luck coding! Post questions in the Discussions page if you run into trouble with anything. 
 
 # Videos of Other Manipulators
+I want to show you some other manipulators besides DeltaZ. Below are some links to see some other cool, funny, and amazing robots. 
+
+1. [Delta robot in factory](https://www.youtube.com/watch?v=QFZMhsVn_CE)
+2. [Human-safe manipulator](https://www.youtube.com/watch?v=dnUwqngH0bM)
+3. [Crash test](https://www.youtube.com/watch?v=R5Gx8jpwyQ0)
+4. [Picking up and placing unique objects](https://www.youtube.com/watch?v=l9U8X6I1vow)
+5. [Human-Assist robot](https://www.youtube.com/watch?v=LgaFkWCtSGU)
+6. [Haptic gloves to teleoperate](https://www.youtube.com/watch?v=rWHk4ht-boM&t=53s)
+7. [Surgical robot sewing grape](https://www.youtube.com/watch?v=0XdC1HUp-rU)
+8. [High speed robot hand](https://www.youtube.com/watch?v=-KxjVlaLBmk)
+9. [ABB robot control](https://www.youtube.com/watch?v=SOESSCXGhFo)
+10. [Fast pick and place demo](https://www.youtube.com/watch?v=e9geaPrEW3E)
+11. [Mini ultra fast delta](https://www.youtube.com/watch?v=rHUnqYDgUFY)
+
+
