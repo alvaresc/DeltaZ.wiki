@@ -85,7 +85,7 @@ Install MRC by visiting [here](https://www.mathworks.com/products/compiler/matla
 <img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/MRC_version.PNG" width = "800">
 
 ### Running the DeltaZ GUI
-1. Once you have MRC installed, you can download the DeltaZ files by navigating to the [main repository page](https://github.com/alvaresc/DeltaZ). Click on the green "Code" button, then click download ZIP.
+1. Once you have MRC installed, you can download the DeltaZ files by navigating to the [main repository page](https://github.com/alvaresc/DeltaZ). Click on the green "Code" button, then click download ZIP. If you would like to clone the project so you have source control, I would recommend downloading [GitHub Desktop](https://desktop.github.com/) and watching this [video](https://www.youtube.com/watch?v=8yqQeTbFZUg) to learn how to clone the project.  If you plan on making contributions to the code or adding large amounts of code to the repository, then you may also want to fork the repo (learn more [here](https://www.youtube.com/watch?v=nT8KGYVurIU) and please leave a comment in discussion before creating any pull requests). Although it is cool to learn how to use GitHub for source control, I will recommend that you just downlead the ZIP file and use a local copy on your computer.
 
 <img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/download_files.PNG" width = "800">
 
