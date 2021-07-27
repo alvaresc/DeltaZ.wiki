@@ -95,14 +95,37 @@ You can solve the forward and inverse kinematics problem on the DeltaZ as well! 
 
 Make sure that you have your DeltaZ running the DeltaZ_communication.ino script and the GUI running on your computer as described previously. I want you to select enable on both the Teleoperate - Angle and the Stick View. Your GUI should look like this.
 
-<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/gui_startup.PNG" width="700"> 
+<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/gui_startup.PNG" width="1000"> 
 
 When you move the robot with the features in the Teleoperate - Position panel (i.e. dragging the blue dot and adjusting the Z Position), you will notice that the Current Joint angles and Teleoperate - Angle Sliders will update. Does this sound familiar?? We are solving the inverse kinematics problem here. Let me break this down:
-1. You set the (x,y,z) position of the end-effector
+1. You set the (x,y,z) position of the end-effector using the GUI
 2. This sends a message to the Arduino saying "Go to the position I just set".
-3. Arduino calculates the joint angles of the robot (i.e. 
+3. Arduino calculates the joint angles of the robot (i.e. solves the inverse kinematics problem)
+4. The Arduino tells the GUI "Here are the joint angles of the robot"
+5. The GUI updates its features with the new joint angles. 
 
+How cool is that! 
 
+Now, lets see how we can solve the forward kinematics problem with DeltaZ. To do this, adjust the sliders in the Teleoperate - Angle Panel. When you do this, you are adjusting the joint angle for one arm only. You should see this on the robot and on the stick model. You should also see that the Current Position and the features in the Teleoperate - Position panel are updating too! Lets break down how this is happening.
+1. You set the joint angles of the robot (θ1, θ2, θ3) using the GUI
+2. This sends a message to the Arduino saying "Go to the position defined by these angles I just set".
+3. Arduino calculates the position of the robot at the specified robot (i.e. solves the forward kinematics problem)
+4. The Arduino tells the GUI "Here is the position of the robot"
+5. The GUI updates its features with the new position.
+
+You will notice that sometimes, you drag one of the angles too far, and the Teleoperate - Angle panel lights up red and the robot stops moving. This is because you ran the robot out of its workspace. You can run the delta out of the Z limits as shown here (notice the Z Position slider is at its minimum).
+
+<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/out_of_z.PNG" width="1000"> 
+
+Or you can run the robot out of the x,y limits of the robot (defined by a radius) as shown here. Notice that the blue dot has turned red and is on the limit of its radius. 
+
+<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/out_of_xy.PNG" width="1000">
+
+You may adjust the workspace by clicking on the the configure button and setting a Radius that is less that 30 mm, a Zmin greater than -75 mm, and a Zmax less than -35mm. You can also revert to the default workspace on this page. 
+
+<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/configure_params.PNG" width="400">
+
+You can also move to a specific position or set specific joint angles using the Move To Position panel. To do this, enter a position that is within the workspace of the robot or joint angles that yield a position within the workspace. The, depending on your input, you can press XYZ Go or θ Go, and the robot will move to that position, and the rest of the GUI will update. If the input is outside of the workspace, the GUI will make a sound and the values will revert to their original values. 
 
 If you would like to learn more about forward and inverse kinematics (or even dive into cool topics such as robot dynamics, control, or planning, then I would check out [Sicilano's Robotics: Modeling, Planning and Control](https://link.springer.com/content/pdf/10.1007%2F978-1-84628-642-1.pdf). [Here](https://www.youtube.com/watch?v=VjsuBT4Npvk) is a video that does a pretty good job introducing FK and IK as well as DH parameters that can be used with more complex robots.
 
