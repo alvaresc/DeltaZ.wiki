@@ -6,6 +6,11 @@ Explain how to get robot moving
   <ol>
     <li><a href="#first-movements">First Movements</a></li>
     <li><a href="#forward-and-inverse-kinematics">Forward and Inverse Kinematics</a></li>
+      <ul>
+        <li><a href="#forward-kinematics-example">Forward Kinematics Example</a></li>
+        <li><a href="#inverse-kinematics-example">Inverse Kinematics Example</a></li>
+        <li><a href="#forward-and-inverse-kinematics-of-deltaz">Forward and Inverse Kinematics of DeltaZ</a></li>
+      </ul>
     <li><a href="#special-functions">Special Functions</a></li>
     <li><a href="#videos-of-other-manipulators">Videos of Other Manipulators</a></li>
   </ol>
@@ -84,8 +89,23 @@ Let's think about our simple robot again. Lets say that we have a fancy device s
 
 <img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/inv_kin_v2.PNG" width="700">
 
+### Forward and Inverse Kinematics of DeltaZ
+You can solve the forward and inverse kinematics problem on the DeltaZ as well! I will not be going into the details of the math for the forward and inverse kineamtics of DeltaZ because it is somewhat complex (see [this website](https://hypertriangle.com/~alex/delta-robot-tutorial/) or [this paper](http://robby.caltech.edu/~jwb/courses/ME115/handouts/DeltaKinematics.pdf) if you want to learn more about the detials). However, we can see forward and inverse kinematics happening in real time on the DeltaZ!
+
+Make sure that you have your DeltaZ running the DeltaZ_communication.ino script and the GUI running on your computer as described previously. I want you to select enable on both the Teleoperate - Angle and the Stick View. Your GUI should look like this.
+
+<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/gui_startup.PNG" width="700"> 
+
+When you move the robot with the features in the Teleoperate - Position panel (i.e. dragging the blue dot and adjusting the Z Position), you will notice that the Current Joint angles and Teleoperate - Angle Sliders will update. Does this sound familiar?? We are solving the inverse kinematics problem here. Let me break this down:
+1. You set the (x,y,z) position of the end-effector
+2. This sends a message to the Arduino saying "Go to the position I just set".
+3. Arduino calculates the joint angles of the robot (i.e. 
+
+
 
 If you would like to learn more about forward and inverse kinematics (or even dive into cool topics such as robot dynamics, control, or planning, then I would check out [Sicilano's Robotics: Modeling, Planning and Control](https://link.springer.com/content/pdf/10.1007%2F978-1-84628-642-1.pdf). [Here](https://www.youtube.com/watch?v=VjsuBT4Npvk) is a video that does a pretty good job introducing FK and IK as well as DH parameters that can be used with more complex robots.
+
+Also, there is an awesome online calculator for delta-style robots like DeltaZ [here](https://www.marginallyclever.com/other/samples/fk-ik-test.html). You can change the size of the robot, and it will automatically calculate the forward and inverse kinematics for you. 
 
 # Special Functions
 (For more advanced users)
