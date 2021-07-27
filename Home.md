@@ -18,4 +18,5 @@ If all of this sounds interesting to you, then you are in the right place. The f
   </ol>
 </details>
 
+If you enjoy working with DeltaZ, please give us a star by clicking on the star in the upper right-hand corner. 
 
