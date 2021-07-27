@@ -153,7 +153,7 @@ Run your function by first closing the GUI, uploading your code to the Arduino, 
 
 Alternatively, you can close the GUI and then upload the modified DeltaZ_communication.ino to the Arduino. Then open up the serial monitor by clicking the magnifying glass in the upper corner of the GUI. Then, run your function by typing SF1, SF2, SF3, or SF4 in the entry box then clicking send as shown below.
 
-<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/special_function_serial_monitor.PNG" width="400">
+<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/special_function_serial_monitor.PNG" width="600">
 
 I prefer to run the special functions via the serial monitor because you are able to use print statements to debug your code (i.e. Serail.println("Print something")).
 
