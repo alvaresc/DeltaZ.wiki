@@ -63,9 +63,26 @@ Lets us also define where the end-effector is in space (x0, y0, z0), relative to
 
 <img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/label_end_effector_position.PNG" width="500">
 
-### Forward Kinematics
-Let's consider a simple robot arm that has one motor and one arm that is 1 meter long. We would like to know where the end-effector of the robot is with respect to its base. The only information that we know is what angle the robot is at relative to the ground. 
+### Forward Kinematics Example
+Let's consider a simple robot arm that has one motor and one arm that is 1 meter long. We would like to know where the end-effector of the robot is with respect to its base. The only information that we know is what angle the robot is at relative to the ground. Here is the robot.
 
+<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/simple_robot_setup_v2.PNG" width="500">
+
+I have used some variables to define the dimensions of the robot. In summary:
+* _a_: length of the robot arm
+* _θ_: angle of the robot arm with respect to the ground
+* _x_: horizontal position of the end effector (in the +x direction from the origin)
+* _y_: vertical position of the end effector (in the +y direction from the origin)
+
+Let's add some values to the dimensions of the robot. Lets say that the robot is 1 meter long(_a_ = 1 m), and the robot is positioned 36° above horizontal (_θ_ = 36°). **In for forward kinematics problem, we find the position of the end-effector given the joint angle of the robot.** We know that cosine(angle) = adjacent/hypotenuse. In this case, the adjacent side of the triangle created by the robot is _x_ (unknown), and the hypotenuse is 1 meter. We also know that sin(angle) = opposite/hypotenuse. The opposite side of the triangle created by the robot is _y_ (unknown), and the hypotenuse is 1 meter. Knowing this information, we can solve the forward kinematics problem. 
+
+<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/fwd_kin.PNG" width="700">
+
+
+### Inverse Kinematics Example
+Let's think about our simple robot again. Lets say that we have a fancy device strapped to the end-effector of the robot that can tell us its (x,y) position. However, we do not have any way to measure the angle of the robot with respect to the ground. **In the inverse kinematics problem, we find the joint angle of the robot knowing the position of the end-effector.** In my opinion, this problem is actually easier for our simple robot. Let's consider a new robot position where the end-effector is at (x,y) = (0.5 m, 0.866 m). How do we find the angle of the robot? Let's see!
+
+<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/inv_kin_v2.PNG" width="700">
 
 
 If you would like to learn more about forward and inverse kinematics (or even dive into cool topics such as robot dynamics, control, or planning, then I would check out [Sicilano's Robotics: Modeling, Planning and Control](https://link.springer.com/content/pdf/10.1007%2F978-1-84628-642-1.pdf). [Here](https://www.youtube.com/watch?v=VjsuBT4Npvk) is a video that does a pretty good job introducing FK and IK as well as DH parameters that can be used with more complex robots.
