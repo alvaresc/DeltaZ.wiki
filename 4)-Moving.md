@@ -147,11 +147,11 @@ You are able to write your own functions in the DeltaZ_communication.ino script.
 
 3. Add your own code to make the robot move or do anything that you like. 
 
-You will see that for SF1, I programmed the robot to move in a circle. Some functions that may be useful for you are goTo(x, y, z), goToAngle(θ1, θ2, θ3), or goHome(). These functions will automatically update the GUI after they run. They also will not allow the robot to move to a position outside of the robot's workspace. If you aren't confident in the Syntax of Arduino, this is a [good video](https://www.youtube.com/watch?v=QO_Jlz1qpDw), and here is the [Arduino documentation](https://www.arduino.cc/reference/en/). 
+You will see that for SF1, I programmed the robot to move in a circle. Some functions that may be useful for you are goTo(x, y, z), goToAngle(θ1, θ2, θ3), or goHome(). Note that prior to these functions, you must add "myDelta." to show that you are accessing the Delta object called myDelta (i.e. myDelta.goTo(), etc.). These functions will automatically update the GUI after they run. They also will not allow the robot to move to a position outside of the robot's workspace. If you aren't confident in the Syntax of Arduino, this is a [good video](https://www.youtube.com/watch?v=QO_Jlz1qpDw), and here is the [Arduino documentation](https://www.arduino.cc/reference/en/). 
 
 Run your function by first closing the GUI, uploading your code to the Arduino, and then cliking on the special function that you would like to run. 
 
-Alternatively, you can close the GUI and then upload the modified DeltaZ_communication.ino to the Arduino. Then open up the serial monitor by clicking the magnifying glass in the upper corner of the GUI. Then, run your function by typing SF1, SF2, SF3, or SF4 in the entry box then clicking send as shown below.
+Alternatively, you can close the GUI and then upload the modified DeltaZ_communication.ino to the Arduino. Then open up the serial monitor by clicking the magnifying glass in the upper corner of the GUI. Then, run your function by typing SF 1, SF 2, SF 3, or SF 4 in the entry box then clicking send as shown below.
 
 <img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/special_function_serial_monitor.PNG" width="600">
 
