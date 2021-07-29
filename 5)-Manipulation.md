@@ -39,7 +39,11 @@ There are even robots in space working on the ISS (international Space Station)
 DeltaZ is a manipulator just like these robots, and with some creative designs, it change its environment in unique and interesting ways. I will walk you through a couple of different manipulation problems. Then, I will show you how to design your own custom end-effectors in TankerCAD so solve your own manipulation problems. 
 
 # Manipulation Ideas
+Here are three manipulation ideas that I had. 
 ### Drawing
+[<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/factory.jpg" width="500">](https://photos.app.goo.gl/KAHXJHgvxtxVNFRt9)
+
+To make Delta
 
 ### Stamping
 
