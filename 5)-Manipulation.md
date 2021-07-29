@@ -84,9 +84,11 @@ Have fun drawing!
 2. Attach the boot using 3 of the 10mm Screws in Nuts.
 3. Fire up the GUI.
 4. Move the boot to one side of the workspace. The foot should be off of the ground near the center of the ball at z = -47.06. If not, please adjust so that the toe of the boot is in the center of the ball. Set this as position 1.
-5. Move the robot to the other side of the workspace maintaining z height. Save this as position 2. 
-6. Move the boot and place the ball where the boot was at in position 2.
-7. If you want, set two other positions on either side of the ball so that the 
+5. Move the robot to the other side of the workspace maintaining z height. Save this as position 2. Ideally, position 2 would be between two of the Legs. 
+6. Setup the goal downrange. 
+7. Move the boot and place the ball where the boot was at in position 2.
+8. (Optional) If you want, set two other positions on either side of the ball so that the robot does moves, feel free! 
+9. Move the robot from position 1 to position 2 to kick the ball.
 
 # Designing an End-Effector
 
