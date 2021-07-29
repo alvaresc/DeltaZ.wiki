@@ -41,7 +41,7 @@ DeltaZ is a manipulator just like these robots, and with some creative designs, 
 # Manipulation Ideas
 Here are three manipulation ideas that I had. 
 ### Drawing
-[<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/factory.jpg" width="500">](https://photos.app.goo.gl/KAHXJHgvxtxVNFRt9)
+[<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/drawing.png" width="500">](https://photos.app.goo.gl/KAHXJHgvxtxVNFRt9)
 
 To make Delta
 
