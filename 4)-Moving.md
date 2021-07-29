@@ -39,11 +39,13 @@ Upload DeltaZ_communcation.ino to the Arduino. Note that it may move sporadicall
 
 Next, you will want to run DeltaZ_GUI.exe. When the program opens (be patient, it may take a moment), you will need to type the name of the serial port that your Arduino is connected to. After this, you are ready to move the robot. Let me walk you through how to move the robot with the GUI. I will explain more functions of the GUI in the next section as well. 
 
-First off, I would recommend setting your delta up so the front dimple is facing you. This makes moving the robot much more intuitive. The image below shows the coordinate axis that DeltaZ knows. 
+First off, I would recommend setting your delta up so the front dot is facing you. This makes moving the robot much more intuitive. The image below shows the coordinate axis that DeltaZ knows which is located at the center of its servos. 
 
-<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/delta_coorinate_axis.PNG" width="500">
+<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/dot_orientation.PNG" width="500">
 
-Note that (x,y,z) = (0,0,0) is right in the middle of the servo motors. The Delta must be at a negative z-height. As the robot's end-effector moves down, it will be at a more negative z-height (i.e. z=-35 is the max height of the end-effector and -75 is the lowest the end-effector can travel).
+Note that (x,y,z) = (0,0,0) is right in the middle of the servo motors. The Delta must be at a negative z-height. As the robot's end-effector moves down, it will be at a more negative z-height (i.e. z=-35 is the max height of the end-effector and -75 is the lowest the end-effector can travel). The workspace of the robot, which is clear blue, is labeled in the image below. This is a cross-sectional view of the robot directly at the center of the servos. 
+
+<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/labeled_workspace.PNG" width="800">
 
 You can change the XY position of the robot by clicking and dragging the blue dot in the Teleoperate-Position Panel. You can adjust the z-height of the robot by adjusting the Z position slider. 
 
