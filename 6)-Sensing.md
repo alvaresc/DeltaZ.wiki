@@ -11,11 +11,10 @@ Cool ways to input information about the outside world to the robot
       <a href="#analog-inputs">Analog Inputs</a>
       <ul>
         <li><a href="#Potentiometer">Potentiometer</a></li>
-        <li><a href="#Joystick">Joystick</a></li>
-        <li><a href="#IR-Sensor">IR Sensor</a></li>
-        <li><a href="#Ultrasonic-Sensor">Ultrasonic Sensor</a></li>
         <li><a href="#Photoresistor">Photoresistor</a></li>
         <li><a href="#Force-Sensitive-Resistor">Force Sensitive Resistor</a></li>
+        <li><a href="#Joystick">Joystick</a></li>
+        <li><a href="#Ultrasonic-Sensor">Ultrasonic Sensor</a></li>
         <li><a href="#combining-inputs">Combining Inputs</a></li>
       </ul>
     </li>
@@ -105,11 +104,11 @@ Here is a demo video (click on image).
 
 [<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/pot_overall.jpg" width="500">](https://photos.app.goo.gl/dM5R5t5vE2KRczJs5)
 
-### Joystick
-### IR Sensor
-### Ultrasonic Sensor
+
 ### Photoresistor
 ### Force Sensitive Resistor
+### Joystick
+### Ultrasonic Sensor
 ### Combining Inputs
 
 If all of these aren't interesting enough for you, there are a number of other analog inputs including IR Distance sensors, temperature sensors, humidity sensors, etc. The key idea here is that robots can gain input from their surroundings and then act upon that information. 
