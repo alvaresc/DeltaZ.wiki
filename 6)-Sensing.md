@@ -33,13 +33,60 @@ There are only a subset of all pins that are capable of analog input, and they a
 
 The interesting thing about analog inputs is that with the same code, we can get the same output from various analog inputs. In this section, I am going to instruct you on how use code in the DeltaZ_communication.ino file to get the robot to move with various inputs. 
 
-In terms of hardware, only acquire the analog inputs from the optional parts in the [1) Materials](https://github.com/alvaresc/DeltaZ/wiki/1%29-Materials) section that you think would be fun to play with. You do not need to buy all of the analog inputs unless you really want them all. Follow the following steps to get setup, and then I will show you how to wire and operate the various sensors. 
+In terms of hardware, only acquire the analog inputs from the optional parts in the [1) Materials](https://github.com/alvaresc/DeltaZ/wiki/1%29-Materials) section that you think would be fun to play with. You do not need to buy all of the analog inputs unless you really want them all. 
 
-1. Open DeltaZ_communication.ino and uncomment these following lines of code (by highlighting them and pressing ctrl+/).
+Follow these steps to get setup for analog inputs, and then I will show you how to wire and operate the various inputs. 
 
+1. Open DeltaZ_communication.ino and uncomment these following lines of code (by highlighting them and pressing ctrl+/) and then upload to the Arduino.
 
+Before setup: 
+```
+int analogVal;
+int analogPin = A0;
+```
 
-We are going to get into analog input and sensing in this section. 
+In loop:
+```
+height = map(analogVal, 0, 1022, -75, -35);
+Serial.println("Height: "+String(height));
+myDelta.goTo(0, 0, height);
+```
+
+After loop: 
+```
+float avg5Analog(int analogPin){
+  float sumReadings = 0;
+  int reading = 0;
+  for (int i = 0; i<5; i++){
+    reading = analogRead(analogPin);
+    sumReadings = sumReadings + reading;
+    delay(10);
+  }
+  return sumReadings/5;
+}
+```
+
+2. If you chose to purchase the [Servo Extender](https://www.sparkfun.com/products/15808), then remove the shroud. To do this, you need to shove a flathead screwdriver (I used a 3/16" screwdriver into the shroud to pop it off. [This video](https://www.youtube.com/watch?v=P80F2cfuvnk) gives a demonstration (do not remove pins). 
+
+3. Connect the servo extender to the A0 row as shown below. If you did not purchase the servo extender, just connect 3 jumper cables in the same spot as the servo extender.
+
+<img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/connect_servo_extender.jpg" width = "1200">
+
+4. Run the cable out of the robot as shown below.
+
+<img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/run_wire.jpg width = "1200">
+
+5. Screw the top onto DeltaZ. 
+
+6. Remove the tape cover on the Breadboard and stick it to the top of DeltaZ.
+
+7. Plug the Servo Extender into the Breadboard. Your robot should look like the following.
+
+<img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/mount_breadboard.jpg" width = "1200">
+
+Breadboard are fun and easy to use. If you haven't used on before, [here](https://www.youtube.com/watch?v=fq6U5Y14oM4) is a video explaining how they are setup. 
+
+You are ready to wire your first input!
 
 # Analog Inputs
 ### Potentiometer
