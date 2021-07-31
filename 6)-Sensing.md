@@ -25,7 +25,7 @@ Cool ways to input information about the outside world to the robot
 # General Setup
 The key idea that I would like to convey in this section is that robots can recieve/sense information from their environment, process the information, and then make decisions and act upon that information.
 
-Microcontrollers (which are the brains of the Arduino) have [digital inputs](https://www.arduino.cc/reference/en/language/functions/digital-io/digitalread/) and [outputs](https://www.arduino.cc/reference/en/language/functions/digital-io/digitalwrite/) which can either input or output a 1 or 0. As an example, consider a button which is a common digital input. If you press the button, you want the microcontroller to register it being pressed, and when you release it, you want the microcontroller to notice that the button is not pressed. There is no in-between state where the button is partially pressed. On the Arduino board, all of the pins are capable of digital input or output (even the pins labeled with A#) as seen in the "pinout" below (from [Arduino's documentation](https://docs.arduino.cc/hardware/nano)). A pinout is just a diagram of what the pin functionalities. 
+Microcontrollers (which are the brains of the Arduino) have [digital inputs](https://www.arduino.cc/reference/en/language/functions/digital-io/digitalread/) and [outputs](https://www.arduino.cc/reference/en/language/functions/digital-io/digitalwrite/) which can either input or output a 1 or 0. As an example, consider a button which is a common digital input. If you press the button, you want the microcontroller to register it being pressed, and when you release it, you want the microcontroller to notice that the button is not pressed. There is no in-between state where the button is partially pressed. On the Arduino board, all of the pins are capable of digital input or output (even the pins labeled with A#) as seen in the "pinout" below (from [Arduino's documentation](https://docs.arduino.cc/hardware/nano)). A pinout is just a diagram of the pin functionalities and their arrangement on the physical component. 
 
 <img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/pinout_nano.png" width = "1200">
 
@@ -39,20 +39,23 @@ Follow these steps to get setup for analog inputs, and then I will show you how 
 
 1. Open DeltaZ_communication.ino and uncomment these following lines of code (by highlighting them and pressing ctrl+/) and then upload to the Arduino.
 
-Before setup: 
+Before setup: This code defines gloabl variables for the analog reading, and an average analog reading. 
 ```
 int analogVal;
+float avgAnalogVal;
 int analogPin = A0;
 ```
+(Notice - no code necessary in setup) 
 
-In loop:
+In loop: This code finds the average of 5 sensor readings, maps to it the range op possible heaights, -75 to -35 mm, prints the height, then tells the robot to go to that height.
 ```
-height = map(analogVal, 0, 1022, -75, -35);
-Serial.println("Height: "+String(height));
-myDelta.goTo(0, 0, height);
+  avgAnalogVal = avg5Analog(analogPin);
+  height = map(avgAnalogVal, 0, 1022, -75, -35);
+  Serial.println("Height: "+String(height));
+  myDelta.goTo(0, 0, height);
 ```
 
-After loop: 
+After loop: this function takes the average of five input readings. Often time analog inputs are noisy, so averaging 5 values prevents erratic motion of the robot. There is also a short delay between each reading to let the input reset if necessay.
 ```
 float avg5Analog(int analogPin){
   float sumReadings = 0;
@@ -68,13 +71,13 @@ float avg5Analog(int analogPin){
 
 2. If you chose to purchase the [Servo Extender](https://www.sparkfun.com/products/15808), then remove the shroud. To do this, you need to shove a flathead screwdriver (I used a 3/16" screwdriver into the shroud to pop it off. [This video](https://www.youtube.com/watch?v=P80F2cfuvnk) gives a demonstration (do not remove pins). 
 
-3. Connect the servo extender to the A0 row as shown below. If you did not purchase the servo extender, just connect 3 jumper cables in the same spot as the servo extender.
+3. Connect the servo extender to the A0 row as shown by the red arrow below. If you did not purchase the servo extender, just connect 3 jumper cables in the same spot as the servo extender.
 
-<img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/connect_servo_extender.jpg" width = "1200">
+<img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/connect_servo_extender_v2.PNG" width = "500">
 
 4. Run the cable out of the robot as shown below.
 
-<img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/run_wire.jpg width = "1200">
+<img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/run_wire.jpg" width = "1200">
 
 5. Screw the top onto DeltaZ. 
 
@@ -82,7 +85,7 @@ float avg5Analog(int analogPin){
 
 7. Plug the Servo Extender into the Breadboard. Your robot should look like the following.
 
-<img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/mount_breadboard.jpg" width = "1200">
+<img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/mount_breadboard.jpg" width = "500">
 
 Breadboard are fun and easy to use. If you haven't used on before, [here](https://www.youtube.com/watch?v=fq6U5Y14oM4) is a video explaining how they are setup. 
 
@@ -90,6 +93,18 @@ You are ready to wire your first input!
 
 # Analog Inputs
 ### Potentiometer
+The first step to using any component is to read the documentation for the part and learn how it works and how it is wired. Briefly, a potentiometer is a resistor that can change resistance values based on the position of the knob. [Here](https://www.sparkfun.com/datasheets/Components/General/TSR-3386.pdf) is the data sheet for the TSR-3386 potentiometer, and [here](https://www.electrical4u.com/potentiometer/) is some further information on how a potentiometer works. From [SparkFun](https://learn.sparkfun.com/tutorials/sparkfun-inventors-kit-experiment-guide---v40/circuit-1b-potentiometer), here is the potentiometer pinout.
+
+<img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/pot_pinout.jpg" width = "500">
+
+And here is what the wiring should look like on your breadboard
+
+<img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/pot_wiring.jpg" width = "600">
+
+Here is a demo video (click on image).
+
+[<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/pot_overall.jpg" width="500">](https://photos.app.goo.gl/dM5R5t5vE2KRczJs5)
+
 ### Joystick
 ### IR Sensor
 ### Ultrasonic Sensor
