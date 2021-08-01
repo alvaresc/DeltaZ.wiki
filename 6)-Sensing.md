@@ -187,11 +187,27 @@ float avgAnalogFast(int analogPin){
 ```
 (This is the same averaging functions as before except without the delay. It makes the joystick run more smoothly).
 
+<img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/2dof_joystick_wiring.jpg" width = "600">
+
 Here is a demo of this functioning (click on image)!
 
 [<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/2_dof_cover.jpg" width="500">](https://photos.app.goo.gl/PqMtFPEeGyZLx3eM8)
 
 ### Ultrasonic Sensor
 ### Combining Inputs
+If you get creative, you can combine the different sensors to control the different degrees of freedom of the robot. In this example, you can use the same code from the joystick section except comment in the final two lines in the loop:
+
+```
+  analogZ = avgAnalogFast(zPin);  // only uncomment this line if using potnetiometer with joystick
+  zVal = map(analogZ, 0, 1022, -75, -35); // only uncomment this line if using potnetiometer with joystick
+```
+
+You can control the XY position of the robot using the joystick and the Z-position using the potentiometer. This allows you to move the robot around in 3 degrees of freedom! In terms of wiring, use exactly the same wiring as given above for the joystick. For the potentiometer, connect another servo extender to row A2 and run it out of the robot to the board. Then wire the potentiometer as given above. Here is how I laid out my board.
+
+<img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/3dof_wiring.jpg" width = "600">
+
+Here is a quick demo video (click on image).
+
+[<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/3dof_cover.jpg" width="500">](https://photos.app.goo.gl/inYKH1Wudy95UP3C9)
 
 If all of these aren't interesting enough for you, there are a number of other analog inputs including IR Distance sensors, temperature sensors, humidity sensors, etc. The key idea here is that robots can gain input from their surroundings and then act upon that information. 
