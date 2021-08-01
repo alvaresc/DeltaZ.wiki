@@ -115,14 +115,15 @@ Photocells are able to change resistance based on the intensity of light on the 
 
 <img src = "http://static.cactus.io/img/sensors/light/ldr/ldr-circuit.jpg" width = "600">
 
-What this shows is that one pin from the photoresistor needs to be connected to power, and the other pin needs to be connected to signal. From the pin that goes to signal, there needs to be a 10K resistor. A resistor is an electrical component that restricts the flow of electricity causing a voltage drop across the resistor. [Here](https://www.digikey.com/en/resources/conversion-calculators/conversion-calculator-resistor-color-code) is a cool tool that tells you a resistor's value based on the colored bands on the resistor. Below is what the wiring looks like on our breadboard.
+What this shows is that one pin from the photoresistor needs to be connected to power, and the other pin needs to be connected to signal. From the pin that goes to signal, there needs to be a 10K (10,000 ohm) resistor. A resistor is an electrical component that restricts the flow of electricity causing a voltage drop across the resistor. [Here](https://www.digikey.com/en/resources/conversion-calculators/conversion-calculator-resistor-color-code) is a cool tool that tells you a resistor's value based on the colored bands on the resistor. Below is what the wiring looks like on our breadboard.
 
 <img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/photo_wiring.jpg" width = "600">
+
+The photocell is connected between power and ground (don't worry, there isn't a "direction" to a photocell. As long as you get the pins in the right locations, you can't go wrong. The same thing applies with direction of the 10K resistor). The 10K resistor is connected between signal and ground.
 
 Experiment with covering the photocell and shining a light on it and see how DeltaZ responds. Here is a quick demo.
 
 [<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/photo_cover.jpg" width="500">](https://photos.app.goo.gl/hDJuydQykWbVy82L6)
-
 
 ### Force Sensitive Resistor
 ### Joystick
