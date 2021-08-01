@@ -121,7 +121,7 @@ What this shows is that one pin from the photoresistor needs to be connected to 
 
 The photocell is connected between power and ground (don't worry, there isn't a "direction" to a photocell. As long as you get the pins in the right locations, you can't go wrong. The same thing applies with direction of the 10K resistor). The 10K resistor is connected between signal and ground.
 
-Experiment with covering the photocell and shining a light on it and see how DeltaZ responds. Here is a quick demo.
+Experiment with covering the photocell and shining a light on it and see how DeltaZ responds. Here is a quick demo (click on image).
 
 [<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/photo_cover.jpg" width="500">](https://photos.app.goo.gl/hDJuydQykWbVy82L6)
 
@@ -132,7 +132,7 @@ A force resistive sensor can measure how hard something is pressing on it. [Here
 
 What this shows is that one pin from the FSR needs to be connected to power, and the other pin needs to be connected to signal. From the pin that goes to signal, there needs to be a 10K (10,000 ohm) resistor. Here is what this looks like on our breadboard.
 
-And here is a demo video!
+And here is a demo video (click on image)!
 
 [<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/fsr_cover.jpg" width="500">](https://photos.app.goo.gl/xhsNGM6tjGKELrHr6)
 
@@ -187,7 +187,7 @@ float avgAnalogFast(int analogPin){
 ```
 (This is the same averaging functions as before except without the delay. It makes the joystick run more smoothly).
 
-Here is a demo of this functioning!
+Here is a demo of this functioning (click on image)!
 
 [<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/2_dof_cover.jpg" width="500">](https://photos.app.goo.gl/PqMtFPEeGyZLx3eM8)
 
