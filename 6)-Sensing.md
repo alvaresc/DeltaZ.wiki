@@ -137,6 +137,15 @@ And here is a demo video!
 [<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/fsr_cover.jpg" width="500">](https://photos.app.goo.gl/xhsNGM6tjGKELrHr6)
 
 ### Joystick
+The joystick module is a bit more challenging to wire up than the other inputs. The joystick is basically two potentiometers in one. If you move the stick along the x-axis, that adjusts one potentiometer, and if you move the joystick in the y-axis, you adjust the other potentiometer. Of course, if you only want to use one axis of the joystick, you can easily wire the it as shown below. This will allow you to use the same code as before.
+
+<img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/1dof_joystick_wiring.jpg" width = "600">
+
+The first 3 pins are connected to the joystick (ground, +5V, and VRx), are connected to ground power and signal. This requires no additional wires to be routed! Here is a demo video (click on image).
+
+[<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/1dof_joystick_cover.jpg" width="500">](https://photos.app.goo.gl/PqMtFPEeGyZLx3eM8)
+
+With this, we can control two directions of motion for the robot. Let's control the x- and y-position of the robot using the joystick. 
 ### Ultrasonic Sensor
 ### Combining Inputs
 
