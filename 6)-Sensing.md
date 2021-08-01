@@ -126,6 +126,16 @@ Experiment with covering the photocell and shining a light on it and see how Del
 [<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/photo_cover.jpg" width="500">](https://photos.app.goo.gl/hDJuydQykWbVy82L6)
 
 ### Force Sensitive Resistor
+A force resistive sensor can measure how hard something is pressing on it. [Here](https://cdn.sparkfun.com/assets/8/a/1/2/0/2010-10-26-DataSheet-FSR402-Layout2.pdf) is the datasheet, and [here](https://learn.adafruit.com/force-sensitive-resistor-fsr/overview) is a some information on the working principle. Good news, the wiring for the Force sensitive resistor (FSR) is exactly the same as the photocell. Just for clarification, here is wiring diagram (image from taken from here).
+
+<img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/fsr_wiring.jpg" width = "600">
+
+What this shows is that one pin from the FSR needs to be connected to power, and the other pin needs to be connected to signal. From the pin that goes to signal, there needs to be a 10K (10,000 ohm) resistor. Here is what this looks like on our breadboard.
+
+And here is a demo video!
+
+[<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/fsr_cover.jpg" width="500">](https://photos.app.goo.gl/xhsNGM6tjGKELrHr6)
+
 ### Joystick
 ### Ultrasonic Sensor
 ### Combining Inputs
