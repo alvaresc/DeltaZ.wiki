@@ -91,4 +91,10 @@ Have fun drawing!
 9. Move the robot from position 1 to position 2 to kick the ball.
 
 # Designing an End-Effector
+Before you design any parts, I would recommend watching [this video](https://www.youtube.com/watch?v=nMwG1wnESDA) on the engineering design process (it also gives a brief intro on different types of engineers. The engineering design process is universal for all types of engineering). It is important to consider what problem you are actually trying to solve and why before you make anything. 
 
+Watch this video to walk you though designing an end-effector in TinkerCAD (click on the image)
+
+[<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/3dof_cover.jpg" width="500">](https://photos.app.goo.gl/inYKH1Wudy95UP3C9)
+
+With the ability to use TinkerCAD and the engineering design process, you have the ability to design any end-effector for your DeltaZ. I encourage you to design your own end-effectors to solve a fun, silly, or useful problem. 
