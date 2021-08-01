@@ -210,4 +210,4 @@ Here is a quick demo video (click on image).
 
 [<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/3dof_cover.jpg" width="500">](https://photos.app.goo.gl/inYKH1Wudy95UP3C9)
 
-If all of these aren't interesting enough for you, there are a number of other analog inputs including IR Distance sensors, temperature sensors, humidity sensors, etc. The key idea here is that robots can gain input from their surroundings and then act upon that information. 
+If all of these aren't interesting enough for you, there are a number of other analog inputs including IR Distance sensors, temperature sensors, humidity sensors, etc. The key idea here is that robots can gain input from their surroundings and then act upon that information. I encourage you to program different functionalities with the robot and its sensors and share back to the community in the [Discussions](https://github.com/alvaresc/DeltaZ/discussions/categories/show-and-tell) page! Can you design an end effector that can do something interesting given a sensor input? Can you make a game with DeltaZ? Use your creativity to explore and learn.
