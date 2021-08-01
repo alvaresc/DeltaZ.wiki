@@ -11,7 +11,7 @@ Cool ways to input information about the outside world to the robot
       <a href="#analog-inputs">Analog Inputs</a>
       <ul>
         <li><a href="#Potentiometer">Potentiometer</a></li>
-        <li><a href="#Photoresistor">Photoresistor</a></li>
+        <li><a href="#photocell">Photocell</a></li>
         <li><a href="#Force-Sensitive-Resistor">Force Sensitive Resistor</a></li>
         <li><a href="#Joystick">Joystick</a></li>
         <li><a href="#Ultrasonic-Sensor">Ultrasonic Sensor</a></li>
@@ -34,7 +34,7 @@ The interesting thing about analog inputs is that with the same code, we can get
 
 In terms of hardware, only acquire the analog inputs from the optional parts in the [1) Materials](https://github.com/alvaresc/DeltaZ/wiki/1%29-Materials) section that you think would be fun to play with. You do not need to buy all of the analog input components unless you really want them all. 
 
-Follow these steps to get setup for analog inputs, and then I will show you how to wire and operate the various input components . 
+Follow these steps to get setup for analog inputs, and then I will show you how to wire and operate the various input components. 
 
 1. Open DeltaZ_communication.ino and uncomment these following lines of code (by highlighting them and pressing ctrl+/) and then upload to the Arduino.
 
@@ -68,9 +68,14 @@ float avg5Analog(int analogPin){
 }
 ```
 
-2. If you chose to purchase the [Servo Extender](https://www.sparkfun.com/products/15808), then remove the shroud. To do this, you need to shove a flathead screwdriver (I used a 3/16" screwdriver into the shroud to pop it off. [This video](https://www.youtube.com/watch?v=P80F2cfuvnk) gives a demonstration (do not remove pins). 
+2. If you chose to purchase the [Servo Extender](https://www.sparkfun.com/products/15808), then remove the shroud. To do this, you need to wedge a flathead screwdriver (I used a 3/16" screwdriver (or a flathead screwdriver close to this size) into the shroud to pop it off. [This video](https://www.youtube.com/watch?v=P80F2cfuvnk) gives a demonstration (do not remove pins). 
 
-3. Connect the servo extender to the A0 row as shown by the red arrow below. If you did not purchase the servo extender, just connect 3 jumper cables in the same spot as the servo extender.
+3. Connect the servo extender to the A0 row as shown by the red arrow below. If you did not purchase the servo extender, just connect 3 jumper cables in the same spot as the servo extender. On the servo extender, the colors indicate:
+* Black -> Ground
+* Red -> Power (5V)
+* White -> Signal
+
+If you use jumpers, keep track of which cable is connected to which pin for the following steps.
 
 <img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/connect_servo_extender_v2.PNG" width = "500">
 
@@ -105,7 +110,20 @@ Here is a demo video (click on image).
 [<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/pot_overall.jpg" width="500">](https://photos.app.goo.gl/dM5R5t5vE2KRczJs5)
 
 
-### Photoresistor
+### Photocell
+Photocells are able to change resistance based on the intensity of light on the component. [Here](http://cdn.sparkfun.com/datasheets/Sensors/LightImaging/SEN-09088.pdf) is the datasheet, and [this video](https://www.youtube.com/watch?v=u9Riurh4y9U) gives more details of the working principle of a photoresistor. Below is the wiring diagram (take from [here](http://cactus.io/hookups/sensors/light/ldr/hookup-arduino-to-ldr-sensor)).
+
+<img src = "http://static.cactus.io/img/sensors/light/ldr/ldr-circuit.jpg" width = "600">
+
+What this shows is that one pin from the photoresistor needs to be connected to power, and the other pin needs to be connected to signal. From the pin that goes to signal, there needs to be a 10K resistor. A resistor is an electrical component that restricts the flow of electricity causing a voltage drop across the resistor. [Here](https://www.digikey.com/en/resources/conversion-calculators/conversion-calculator-resistor-color-code) is a cool tool that tells you a resistor's value based on the colored bands on the resistor. Below is what the wiring looks like on our breadboard.
+
+<img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/photo_wiring.jpg" width = "600">
+
+Experiment with covering the photocell and shining a light on it and see how DeltaZ responds. Here is a quick demo.
+
+[<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/photo_cover.jpg" width="500">](https://photos.app.goo.gl/hDJuydQykWbVy82L6)
+
+
 ### Force Sensitive Resistor
 ### Joystick
 ### Ultrasonic Sensor
