@@ -14,7 +14,6 @@ Cool ways to input information about the outside world to the robot
         <li><a href="#photocell">Photocell</a></li>
         <li><a href="#Force-Sensitive-Resistor">Force Sensitive Resistor</a></li>
         <li><a href="#Joystick">Joystick</a></li>
-        <li><a href="#Ultrasonic-Sensor">Ultrasonic Sensor</a></li>
         <li><a href="#combining-inputs">Combining Inputs</a></li>
       </ul>
     </li>
@@ -193,7 +192,6 @@ Here is a demo of this functioning (click on image)!
 
 [<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/2_dof_cover.jpg" width="500">](https://photos.app.goo.gl/PqMtFPEeGyZLx3eM8)
 
-### Ultrasonic Sensor
 ### Combining Inputs
 If you get creative, you can combine the different sensors to control the different degrees of freedom of the robot. In this example, you can use the same code from the joystick section except comment in the final two lines in the loop:
 
