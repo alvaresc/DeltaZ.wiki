@@ -145,7 +145,52 @@ The first 3 pins are connected to the joystick (ground, +5V, and VRx), are conne
 
 [<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/1dof_joystick_cover.jpg" width="500">](https://photos.app.goo.gl/PqMtFPEeGyZLx3eM8)
 
-With this, we can control two directions of motion for the robot. Let's control the x- and y-position of the robot using the joystick. 
+If you want dive into something a bit more advanced, we can use the other axis of the joystick with a bit of coding and wiring. Let's control the x- and y-position of the robot using the joystick. First, lets wire the joystick. First, you need to take one of your jumpers, connect it to A1, and then run it though the same hole as the servo extender. Connect this jumper to the VRy pin on the Joystick as shown below. 
+
+<img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/2dof_joystick_wiring.jpg" width = "600">
+
+Comment out the code for the general analog input. Comment in this code, and then upload to your arduino: 
+
+From before setup:
+```
+int zVal = -47.06;
+int xVal;
+int yVal;
+int analogX;
+int analogY;
+int analogZ;
+int zPin = A2;
+int xPin = A1;
+int yPin = A0;
+```
+
+In the loop:
+```
+  analogX = avgAnalogFast(xPin);
+  xVal = map(analogX, 0, 1022, -21, 21);
+  analogY = avgAnalogFast(yPin);
+  yVal = map(analogY, 0, 1022, -21, 21);
+  myDelta.goTo(xVal,yVal,zVal);
+```
+
+After the loop: 
+```
+float avgAnalogFast(int analogPin){
+  float sumReadings = 0;
+  int reading = 0;
+  for (int i = 0; i<5; i++){
+    reading = analogRead(analogPin);
+    sumReadings = sumReadings + reading;
+  }
+  return sumReadings/5;
+}
+```
+(This is the same averaging functions as before except without the delay. It makes the joystick run more smoothly).
+
+Here is a demo of this functioning!
+
+[<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/2_dof_cover.jpg" width="500">](https://photos.app.goo.gl/PqMtFPEeGyZLx3eM8)
+
 ### Ultrasonic Sensor
 ### Combining Inputs
 
