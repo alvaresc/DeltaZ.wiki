@@ -1,4 +1,4 @@
-BOM + shopping links as well as assembly/printing instructions
+_3D-printing and acquiring parts._
 
 <!-- TABLE OF CONTENTS -->
 <details open="open">
