@@ -99,6 +99,6 @@ Before you design any parts, I would recommend watching [this video](https://www
 
 Watch this video to walk you though designing an end-effector in TinkerCAD (click on the image)
 
-[<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/3dof_cover.jpg" width="500">](https://photos.app.goo.gl/inYKH1Wudy95UP3C9)
+[<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/hook_and_weight_cover.PNG" width="500">](https://photos.app.goo.gl/WGnkvNKrJJkJWYJM8)
 
 With the ability to use TinkerCAD and the engineering design process, you have the ability to design any end-effector for your DeltaZ. I encourage you to design your own end-effectors to solve a fun, silly, or useful problem. Maybe make DeltaZ play your favorite sport or make it do something useful for you!
