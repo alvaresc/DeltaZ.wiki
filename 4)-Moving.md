@@ -1,4 +1,4 @@
-Explain how to get robot moving
+How to get DeltaZ moving and the supporting math.
 
 <!-- TABLE OF CONTENTS -->
 <details open="open">
@@ -16,6 +16,8 @@ Explain how to get robot moving
     <li><a href="#videos-of-other-manipulators">Videos of Other Manipulators</a></li>
   </ol>
 </details>
+
+[<img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/moving_image.jpg" width = "800">]()
 
 # First Movements
 We will first get DeltaZ moving with its GUI. Before we run any code, I want to give a brief overview of how the code is setup and where it is run. On the Arduino, you will run the file, DeltaZ_communication.ino. If you downloaded the repository as recommended in [3) Setup](https://github.com/alvaresc/DeltaZ/wiki/3%29-Setup), this file is in DeltaZ\Arduino\DeltaZ_communication. Within this folder, there should be three files, DeltaRobot.cpp, DeltaRobot.h, and DeltaZ_communcation.ino. You must have all three of these files in the DeltaZ_communcation folder for the code to function. DeltaRobot is a library which contains the code to create a Delta object ([here](https://www.youtube.com/watch?v=SiBw7os-_zI) is a link to learn more about object oriented programing if you are interested! Also [freeCodeCamp](https://www.freecodecamp.org/) is an awesome resource to learn how to code). Essentially a Delta object has information, or properties, such as where the end-effector of the robot is, the joint angles of the robot, and anything else that would be important for a Delta to know. The Delta object can also do things with its methods, or functions. A summary of what the Delta knows and can do is given below.
