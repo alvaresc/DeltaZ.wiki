@@ -6,7 +6,7 @@ _Learn to make DeltaZ interact with its environment_
   <ol>
     <li><a href="#introduction-to-manipulation">Introduction to Manipulation</a></li>
     <li>
-      <a href="#manipulation-ideas">License</a>
+      <a href="#manipulation-ideas">Manipulation Ideas</a>
       <ul>
         <li><a href="#drawing">Drawing</a></li>
         <li><a href="#stamping">Stamping</a></li>
