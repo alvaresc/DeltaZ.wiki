@@ -1,4 +1,4 @@
-What you need to know to get DeltaZ's software up and running. 
+_What you need to know to get DeltaZ's software up and running_
 
 <!-- TABLE OF CONTENTS -->
 <details open="open">
