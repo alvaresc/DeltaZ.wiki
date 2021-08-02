@@ -1,4 +1,4 @@
-Cool ways to input information about the outside world to the robot
+_How to receive information about the world and act._
 
 <!-- TABLE OF CONTENTS -->
 <details open="open">
@@ -19,6 +19,8 @@ Cool ways to input information about the outside world to the robot
     </li>
   </ol>
 </details>
+
+
 
 # General Setup
 The key idea that I would like to convey in this section is that robots can recieve/sense information from their environment, process the information, and then make decisions and act upon that information.
