@@ -1,4 +1,4 @@
-_How to receive information about the world and act._
+_How to receive information about the world and act_
 
 <!-- TABLE OF CONTENTS -->
 <details open="open">
