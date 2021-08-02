@@ -1,5 +1,3 @@
-Get on the right track for setting up DetlaZ's software.
-
 <!-- TABLE OF CONTENTS -->
 <details open="open">
   <summary>Table of Contents</summary>
@@ -30,6 +28,7 @@ Get on the right track for setting up DetlaZ's software.
   </ol>
 </details>
 
+[<img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/setup-image.jpg" width = "800">]()
 
 # Arduino
 [Arduino](https://www.arduino.cc/) is a free and open source software geared towards developing electronic projects. They have a number of awesome products, but DeltaZ uses one of their boards, the Arduino Nano. The Nano in an affordable product with great functionality. Your computer may not have the drivers to detect the Nano, so you may need to install them. This section will give you a brief overview of how to get the Arduino software, install the drivers for this board, and how to run programs. 
