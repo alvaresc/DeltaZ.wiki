@@ -93,11 +93,13 @@ Have fun drawing!
 9. Move the robot from position 1 to position 2 to kick the ball.
 
 # Designing an End-Effector
+Watch this video to walk you though designing an end-effector in TinkerCAD (click on the image).
+
 [<img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/design_image.jpg" width = "800">]()
 
 Before you design any parts, I would recommend watching [this video](https://www.youtube.com/watch?v=nMwG1wnESDA) on the engineering design process (it also gives a brief intro on different types of engineers. The engineering design process is universal for all types of engineering). It is important to consider what problem you are actually trying to solve and why before you make anything. 
 
-Watch this video to walk you though designing an end-effector in TinkerCAD (click on the image)
+Here is a demo video using a similar hook and weight that I 3D printed. 
 
 [<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/hook_and_weight_cover.PNG" width="500">](https://photos.app.goo.gl/WGnkvNKrJJkJWYJM8)
 
