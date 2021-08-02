@@ -1,3 +1,5 @@
+What you need to know to get DeltaZ's software up and running. 
+
 <!-- TABLE OF CONTENTS -->
 <details open="open">
   <summary>Table of Contents</summary>
