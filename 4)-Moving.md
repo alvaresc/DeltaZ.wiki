@@ -1,4 +1,4 @@
-How to get DeltaZ moving and the supporting math.
+_How to get DeltaZ moving and the supporting math_
 
 <!-- TABLE OF CONTENTS -->
 <details open="open">
