@@ -86,7 +86,7 @@ I have used some variables to define the dimensions of the robot. In summary:
 
 Let's add some values to the dimensions of the robot. Lets say that the robot is 1 meter long(_a_ = 1 m), and the robot is positioned 36° above horizontal (_θ_ = 36°). **In for forward kinematics problem, we find the position of the end-effector given the joint angle of the robot.** We know that cosine(angle) = adjacent/hypotenuse. In this case, the adjacent side of the triangle created by the robot is _x_ (unknown), and the hypotenuse is 1 meter. We also know that sin(angle) = opposite/hypotenuse. The opposite side of the triangle created by the robot is _y_ (unknown), and the hypotenuse is 1 meter. Knowing this information, we can solve the forward kinematics problem. 
 
-<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/fwd_kin.PNG" width="700">
+<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/fwd_kin_v2.PNG" width="700">
 
 
 ### Inverse Kinematics Example
