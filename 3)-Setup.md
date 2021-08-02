@@ -21,7 +21,7 @@ _What you need to know to get DeltaZ's software up and running_
       </ul>
     </li>
     <li>
-      <a href="#tinkerCAD">tinkerCAD</a>
+      <a href="#tinkerCAD">TinkerCAD</a>
       <ul>
         <li><a href="#sign-up">Sign Up</a></li>
         <li><a href="#tutorials">Tutorials</a></li>
