@@ -1,4 +1,4 @@
-Welcome to the DeltaZ Wiki! This is were you will learn how to acquire, setup, build, and operate your DeltaZ. 
+_Welcome to the DeltaZ Wiki! This is were you will learn how to acquire, setup, build, and operate your DeltaZ._
 
 [<img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/intro_image.jpg" width = "800">]()
 
