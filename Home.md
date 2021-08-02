@@ -1,6 +1,6 @@
 _Welcome to the DeltaZ Wiki! This is were you will learn how to acquire, setup, build, and operate your DeltaZ._
 
-[<img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/intro_image.jpg" width = "800">](https://rose-hulman.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=b62523cb-aa69-47c8-8840-ad780023ccfd)
+[<img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/intro_image.jpg" width = "800">](https://rose-hulman.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=7e710117-7253-45d8-9a41-ad780026ea8f)
 
 ## Introduction
 
