@@ -1,4 +1,4 @@
-_3D-printing and acquiring parts._
+_3D-printing and assembly instructions_
 
 <!-- TABLE OF CONTENTS -->
 <details open="open">
