@@ -20,7 +20,7 @@ _How to receive information about the world and act_
   </ol>
 </details>
 
-
+[<img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/sensing_image.jpg" width = "800">]()
 
 # General Setup
 The key idea that I would like to convey in this section is that robots can recieve/sense information from their environment, process the information, and then make decisions and act upon that information.
