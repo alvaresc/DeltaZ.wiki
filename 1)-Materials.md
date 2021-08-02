@@ -82,7 +82,7 @@ Again, there really isn't a "magic" PLA here. Anything that works with your prin
 ### Flexible
 The flexible components of DeltaZ are printed from a flexible material called TPU (thermoplastic polyurethane). TPU is not as common as PLA, so it is likely that you will need to purchase this. There is one type of TPU95A (TPU with a hardness rating of 95A). If you have a bowden drive printer (filament driving motor is not on the extruder), then you should order one of the two filaments below. Although many places online will say that you cannot print TPU on a bowden drive printer, the SainSmart and Ultimaker PLA will work. If you need to purchase TPU:
 
->Recommended 1.75 mm TPU95A filament ($29.99/0.8kg): [SainSmart TPU](https://www.amazon.com/SainSmart-Flexible-Printing-Filament-Dimensional/dp/B00TI3JUUQ/ref=sr_1_1_sspa?dchild=1&keywords=sainsmart%2BTPU&qid=1626819135&sr=8-1-spons&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUEyVjU1UlJMTlNNWDhBJmVuY3J5cHRlZElkPUEwMjA5NTMxMzdFQjhZTEhPRVpWVSZlbmNyeXB0ZWRBZElkPUEwNzQwMTkwMTVHWFM2NzlBSTJYSyZ3aWRnZXROYW1lPXNwX2F0ZiZhY3Rpb249Y2xpY2tSZWRpcmVjdCZkb05vdExvZ0NsaWNrPXRydWU&th=1)
+>Recommended 1.75 mm TPU 95A filament ($29.99/0.8kg): [SainSmart TPU](https://www.amazon.com/SainSmart-Flexible-Printing-Filament-Dimensional/dp/B00TI3JUUQ/ref=sr_1_1_sspa?dchild=1&keywords=sainsmart%2BTPU&qid=1626819135&sr=8-1-spons&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUEyVjU1UlJMTlNNWDhBJmVuY3J5cHRlZElkPUEwMjA5NTMxMzdFQjhZTEhPRVpWVSZlbmNyeXB0ZWRBZElkPUEwNzQwMTkwMTVHWFM2NzlBSTJYSyZ3aWRnZXROYW1lPXNwX2F0ZiZhY3Rpb249Y2xpY2tSZWRpcmVjdCZkb05vdExvZ0NsaWNrPXRydWU&th=1)
 
 >Recommended 2.85 mm TPU 95A filament ($49.95/0.75 kg): [Ultimaker TPU](https://www.dynamism.com/ultimaker-nfc-pla-white.html)
 
