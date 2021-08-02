@@ -1,4 +1,4 @@
-_Learn to make DeltaZ interact with its environment._
+_Learn to make DeltaZ interact with its environment_
 
 <!-- TABLE OF CONTENTS -->
 <details open="open">
