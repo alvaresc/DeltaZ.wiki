@@ -1,4 +1,4 @@
-Talk about how robots interact with their environment and how this is useful
+_Learn to make DeltaZ interact with its environment._
 
 <!-- TABLE OF CONTENTS -->
 <details open="open">
@@ -16,6 +16,8 @@ Talk about how robots interact with their environment and how this is useful
     <li><a href="#designing-an-end-effector">Designing an End-Effector</a></li>
   </ol>
 </details>
+
+[<img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/manipulation_image.jpg" width = "800">]()
 
 # Introduction to Manipulation
 Robot manipulators consist of a series of bodies interconnected by articulated joints and have a means for performing a task ([Sicilano](https://books.google.com/books?id=jPCAFmE-logC)). Robot manipulators are helpful to us in many different ways. In particular, they can do work that is too dangerous, repetitive or heavy for humans. For example, here is an image of robot manipulators collaborating on fabrication processes in an automotive factory. 
