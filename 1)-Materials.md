@@ -21,6 +21,8 @@ What you will need to make this project happen
   </ol>
 </details>
 
+[<img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/materials_image.jpg" width = "800">]()
+
 # BOM
 There are some parts of the DeltaZ which are essential to the construction and functioning of the robot. I would recommend buying fasteners from [BoltDepot](https://www.boltdepot.com/Default.aspx) since you are able to buy part of a package. Note that the nuts, bolts, and washers are pretty tiny so you may want to order a few extra incase you drop them. Also, if you plan to attach end-effectors to your DeltaZ, I would recommend buying 4 additional 10mm Screws and Nuts.
 
