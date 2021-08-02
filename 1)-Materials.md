@@ -1,4 +1,4 @@
-What you will need to make this project happen
+_What you will need to make this project happen_
 <!-- TABLE OF CONTENTS -->
 <details open="open">
   <summary>Contents</summary>
