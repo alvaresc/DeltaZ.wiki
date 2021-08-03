@@ -21,7 +21,7 @@ _3D-printing and assembly instructions_
   </ol>
 </details>
 
-[<img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/building_image.jpg" width = "800">]()
+[<img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/building_image.jpg" width = "800">](https://drive.google.com/file/d/1-Gm2AtXx6NqFTCnuMGaEaahKwcsfWGdj/view?usp=sharing)
 
 # Naming 
 Before we get into the nitty-gritty with 3D printing and assembly, we need to establish a common naming scheme in order to reference parts. Here is a labeled image with all of the parts to build the robot, included the 3D printed parts. Note that Self Tapping Screws (12) and the Servo Screws (13) are included with the Servos (15). 
