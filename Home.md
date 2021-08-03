@@ -24,3 +24,4 @@ If all of this sounds interesting to you, then you are in the right place. The f
 
 If you enjoy working with DeltaZ, please give us a star by clicking on the star in the upper right-hand corner. 
 
+We are currently working on making DeltaZ more accessible to users. As a note, subtitles can be viewed in the Panopto videos by click on the "Captions" tab on the left side of the screen when viewing the video. We are working on adding captions to all videos. 
