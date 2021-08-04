@@ -79,7 +79,7 @@ The components that will be printed from PLA are:
 * Cap
 * Legs (x3)
 * Divider
-* Forearm
+* Forearm (x3)
 
 If you downloaded a ZIP file of all the repository's files, then the STLs for these parts are in the folder, DeltaZ/CAD/STL/Main Components/. Otherwise, the STL files for these parts can be downloaded individually from GitHub [here](https://github.com/alvaresc/DeltaZ/tree/main/CAD/STL/Main%20Components). If you wish you modify the parts, the Fusion 360 project file is [here](https://github.com/alvaresc/DeltaZ/blob/main/CAD/Fusion/deltaz_assembly.f3z). 
 
