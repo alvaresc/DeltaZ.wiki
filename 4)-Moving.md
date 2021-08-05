@@ -47,7 +47,7 @@ First off, I would recommend setting your delta up so the front dot is facing yo
 
 Note that (x,y,z) = (0,0,0) is right in the middle of the servo motors. The Delta must be at a negative z-height. As the robot's end-effector moves down, it will be at a more negative z-height (i.e. z=-35 mm is the max height of the end-effector and -75 mm is the lowest the end-effector can travel). The workspace of the robot, which is clear blue, is labeled in the image below. This is a cross-sectional view of the robot at the center of the servos. (Note: all dimensions are in millimeters, and ϕ indicates a diameter).
 
-<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/labeled_workspace.PNG" width="800">
+<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/labeled_workspace_v2.PNG" width="800">
 
 You can change the XY position of the robot by clicking and dragging the blue dot in the Teleoperate-Position Panel. You can adjust the z-height of the robot by adjusting the Z position slider. 
 
