@@ -17,7 +17,7 @@ _Learn to make DeltaZ interact with its environment_
   </ol>
 </details>
 
-[<img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/manipulation_image.jpg" width = "800">](https://rose-hulman.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=693b295d-fec3-4ee3-9134-ad7801719e11)
+[<img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/manipulation_play.jpg" width = "800">](https://rose-hulman.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=693b295d-fec3-4ee3-9134-ad7801719e11)
 
 # Introduction to Manipulation
 Robot manipulators consist of a series of bodies interconnected by articulated joints and have a means for performing a task ([Sicilano](https://books.google.com/books?id=jPCAFmE-logC)). Robot manipulators are helpful to us in many different ways. In particular, they can do work that is too dangerous, repetitive or heavy for humans. For example, here is an image of robot manipulators collaborating on fabrication processes in an automotive factory. 
