@@ -95,7 +95,7 @@ Have fun drawing!
 # Designing an End-Effector
 Watch this video to walk you though designing an end-effector in TinkerCAD (click on the image).
 
-[<img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/design_image.jpg" width = "800">](https://rose-hulman.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=583e7d28-e19c-4866-a11c-ad780177182a)
+[<img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/design_play.jpg" width = "800">](https://rose-hulman.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=583e7d28-e19c-4866-a11c-ad780177182a)
 
 Before you design any parts, I would recommend watching [this video](https://www.youtube.com/watch?v=nMwG1wnESDA) on the engineering design process (it also gives a brief intro on different types of engineers. The engineering design process is universal for all types of engineering). It is important to consider what problem you are actually trying to solve and why before you make anything. 
 
