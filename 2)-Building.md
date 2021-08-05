@@ -21,7 +21,7 @@ _3D-printing and assembly instructions_
   </ol>
 </details>
 
-[<img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/building_image.jpg" width = "800">](https://www.youtube.com/watch?v=Mg2i0toDOXg&t=1s)
+[<img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/building_play.jpg" width = "800">](https://www.youtube.com/watch?v=Mg2i0toDOXg&t=1s)
 
 (Note: you can enable subtitles on this video by clicking on the "CC" icon at the bottom of the screen).
 
