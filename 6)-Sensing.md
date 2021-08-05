@@ -108,7 +108,7 @@ And here is what the wiring should look like on your breadboard
 
 Here is a demo video (click on image).
 
-[<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/pot_overall.jpg" width="500">](https://photos.app.goo.gl/dM5R5t5vE2KRczJs5)
+[<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/pot_play.PNG" width="500">](https://photos.app.goo.gl/dM5R5t5vE2KRczJs5)
 
 
 ### Photocell
@@ -124,7 +124,7 @@ The photocell is connected between power and ground (don't worry, there isn't a 
 
 Experiment with covering the photocell and shining a light on it and see how DeltaZ responds. Here is a quick demo (click on image).
 
-[<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/photo_cover.jpg" width="500">](https://photos.app.goo.gl/hDJuydQykWbVy82L6)
+[<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/photo_play.PNG" width="500">](https://photos.app.goo.gl/hDJuydQykWbVy82L6)
 
 ### Force Sensitive Resistor
 A force resistive sensor can measure how hard something is pressing on it. [Here](https://cdn.sparkfun.com/assets/8/a/1/2/0/2010-10-26-DataSheet-FSR402-Layout2.pdf) is the datasheet, and [here](https://learn.adafruit.com/force-sensitive-resistor-fsr/overview) is a some information on the working principle. Good news, the wiring for the Force sensitive resistor (FSR) is exactly the same as the photocell. Just for clarification, here is wiring diagram (image from taken from here).
@@ -135,7 +135,7 @@ What this shows is that one pin from the FSR needs to be connected to power, and
 
 And here is a demo video (click on image)!
 
-[<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/fsr_cover.jpg" width="500">](https://photos.app.goo.gl/xhsNGM6tjGKELrHr6)
+[<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/fsr_play.PNG" width="500">](https://photos.app.goo.gl/xhsNGM6tjGKELrHr6)
 
 ### Joystick
 The joystick module is a bit more challenging to wire up than the other inputs. The joystick is basically two potentiometers in one. If you move the stick along the x-axis, that adjusts one potentiometer, and if you move the joystick in the y-axis, you adjust the other potentiometer. Of course, if you only want to use one axis of the joystick, you can easily wire the it as shown below. This will allow you to use the same code as before.
@@ -144,7 +144,7 @@ The joystick module is a bit more challenging to wire up than the other inputs. 
 
 The first 3 pins are connected to the joystick (ground, +5V, and VRx), are connected to ground power and signal. This requires no additional wires to be routed! Here is a demo video (click on image).
 
-[<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/1dof_joystick_cover.jpg" width="500">](https://photos.app.goo.gl/PqMtFPEeGyZLx3eM8)
+[<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/1dof_play.PNG" width="500">](https://photos.app.goo.gl/PqMtFPEeGyZLx3eM8)
 
 If you want dive into something a bit more advanced, we can use the other axis of the joystick with a bit of coding and wiring. Let's control the x- and y-position of the robot using the joystick. First, lets wire the joystick. First, you need to take one of your jumpers, connect it to A1, and then run it though the same hole as the servo extender. Connect this jumper to the VRy pin on the Joystick as shown below. 
 
@@ -192,7 +192,7 @@ float avgAnalogFast(int analogPin){
 
 Here is a demo of this functioning (click on image)!
 
-[<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/2_dof_cover.jpg" width="500">](https://photos.app.goo.gl/PqMtFPEeGyZLx3eM8)
+[<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/2dof_play.PNG" width="500">](https://photos.app.goo.gl/PqMtFPEeGyZLx3eM8)
 
 ### Combining Inputs
 If you get creative, you can combine the different sensors to control the different degrees of freedom of the robot. In this example, you can use the same code from the joystick section except comment in the final two lines in the loop:
@@ -208,6 +208,6 @@ You can control the XY position of the robot using the joystick and the Z-positi
 
 Here is a quick demo video (click on image).
 
-[<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/3dof_cover.jpg" width="500">](https://photos.app.goo.gl/inYKH1Wudy95UP3C9)
+[<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/3dof_play.PNG" width="500">](https://photos.app.goo.gl/inYKH1Wudy95UP3C9)
 
 If all of these aren't interesting enough for you, there are a number of other analog inputs including IR Distance sensors, ultrasonic distance sensors, temperature sensors, humidity sensors, etc. The key idea here is that robots can gain input from their surroundings and then act upon that information. I encourage you to program different functionalities with the robot and its sensors and share back to the community in the [Discussions](https://github.com/alvaresc/DeltaZ/discussions/categories/show-and-tell) page! Can you design an end effector that can do something interesting given a sensor input? Can you make a game with DeltaZ? Use your creativity to explore and learn.
