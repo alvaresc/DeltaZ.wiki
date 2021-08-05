@@ -43,7 +43,7 @@ DeltaZ is a manipulator just like these robots, and with some creative designs, 
 # Manipulation Ideas
 Here are three manipulation ideas that I had. **Note, click on images below subheadings to take you to a video demonstration!**
 ### Drawing
-[<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/drawing.png" width="500">](https://photos.app.goo.gl/KAHXJHgvxtxVNFRt9)
+[<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/drawing_play.PNG" width="500">](https://photos.app.goo.gl/KAHXJHgvxtxVNFRt9)
 
 (Note that in this video, I am holding the top of the DeltaZ to prevent tipping. However, if you have the base attached, I would recommend using sticky notes to draw on)
 
@@ -59,7 +59,7 @@ Here are three manipulation ideas that I had. **Note, click on images below subh
 Have fun drawing!
 
 ### Stamping
-[<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/stamping.png" width="500">](https://photos.app.goo.gl/ikjyUNjbxHmMDo937)
+[<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/stamping_play.PNG" width="500">](https://photos.app.goo.gl/ikjyUNjbxHmMDo937)
 
 (Note that in this video, I am holding the top of the DeltaZ to prevent tipping. However, if you have the base attached, I would recommend using sticky notes to stamp on)
 
@@ -78,7 +78,7 @@ Have fun drawing!
 
 
 ### Soccer
-[<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/playing_soccer.png" width="500">](https://photos.app.goo.gl/8UkdY4hxhD5TVSTd6)
+[<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/soccer_play.PNG" width="500">](https://photos.app.goo.gl/8UkdY4hxhD5TVSTd6)
 
 (Note, if you choose to do this manipulation task, I highly recommend that you use the base. Otherwise, at least configure zMin such that the boot cannot touch the ground. If so, the robot may flip over. Also, be wary of stepping on the ball and causing the robot to flip if you choose to not use the base.)  
 
@@ -101,6 +101,6 @@ Before you design any parts, I would recommend watching [this video](https://www
 
 Here is a demo video using a similar hook and weight that I 3D printed. 
 
-[<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/hook_and_weight_cover.PNG" width="500">](https://photos.app.goo.gl/WGnkvNKrJJkJWYJM8)
+[<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/hook_play.PNG" width="500">](https://photos.app.goo.gl/WGnkvNKrJJkJWYJM8)
 
 With the ability to use TinkerCAD and the engineering design process, you have the ability to design any end-effector for your DeltaZ. I encourage you to design your own end-effectors to solve a fun, silly, or useful problem. Maybe make DeltaZ play your favorite sport or make it do something useful for you!
