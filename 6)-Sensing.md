@@ -140,7 +140,7 @@ And here is a demo video (click on image)!
 ### Joystick
 The joystick module is a bit more challenging to wire up than the other inputs. The joystick is basically two potentiometers in one. If you move the stick along the x-axis, that adjusts one potentiometer, and if you move the joystick in the y-axis, you adjust the other potentiometer. Of course, if you only want to use one axis of the joystick, you can easily wire the it as shown below. This will allow you to use the same code as before.
 
-<img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/1dof_joystick_wiring.jpg" width = "600">
+<img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/1dof_wiring_labeled.PNG" width = "600">
 
 The first 3 pins are connected to the joystick (ground, +5V, and VRx), are connected to ground power and signal. This requires no additional wires to be routed! Here is a demo video (click on image).
 
@@ -148,7 +148,7 @@ The first 3 pins are connected to the joystick (ground, +5V, and VRx), are conne
 
 If you want dive into something a bit more advanced, we can use the other axis of the joystick with a bit of coding and wiring. Let's control the x- and y-position of the robot using the joystick. First, lets wire the joystick. First, you need to take one of your jumpers, connect it to A1, and then run it though the same hole as the servo extender. Connect this jumper to the VRy pin on the Joystick as shown below. 
 
-<img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/2dof_joystick_wiring.jpg" width = "600">
+<img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/2dof_wiring_labeled.PNG" width = "600">
 
 Comment out the code for the general analog input. Comment in this code, and then upload to your arduino: 
 
