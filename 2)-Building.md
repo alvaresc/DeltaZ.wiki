@@ -87,6 +87,10 @@ If you downloaded a ZIP file of all the repository's files, then the STLs for th
 
 I do not have any special recommendations for your PLA print settings, and I do not foresee you having too much trouble with printing these parts. All 6 parts listed above are able to print without support material. Your biggest challenge will be the top of the three arches on the Body. To get this to print well, I would recommend using a layer height of 0.1 mm (if you have the time). If not, a layer height of 0.2 mm with 20% infill will give great results. I like to use adhesion (or brim) to adhere the legs to the baseplate since they are so tall. Other than that, I recommend just use default slicer settings for PLA. 
 
+Here is an image showing how I arranged the parts on the build plate of my 3D printer. This shoul give you a sense of how to orient parts when printing.
+
+<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/parts_on_build_plate.PNG" width="1200">
+
 ### Soft Delta
 The Soft Delta is printed from TPU 95A which is a flexible material. 3D printing this part requires a bit more attention to detail, but with some persistence (and some luck), you will be able to successfully print TPU (even if you have a Bowden drive printer).
 
