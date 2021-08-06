@@ -188,8 +188,6 @@ float avgAnalogFast(int analogPin){
 ```
 (This is the same averaging functions as before except without the delay. It makes the joystick run more smoothly).
 
-<img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/2dof_joystick_wiring.jpg" width = "600">
-
 Here is a demo of this functioning (click on image)!
 
 [<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/2dof_play.PNG" width="500">](https://photos.app.goo.gl/PqMtFPEeGyZLx3eM8)
