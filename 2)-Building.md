@@ -180,18 +180,15 @@ Here is how I tightened the bolts using the Allen Key and Cross Wrench
 14. **Add Washers to each of the three 10mm Screws.** 
 <img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/washers_on.jpg" width="500">
 
-15. **Place 10mm Screws with Washers into Soft Delta.** Orient the screws as shown below.
-<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/screws_in_delta.jpg" width="500">
-
-16. **Attach the Soft Delta to the Forearms.** Use the Allen Key for this. Ensure that the flat section of the Soft Delta legs are flush with the Forearms.
+15. **Attach the Soft Delta to the Forearms.** Use three 10mm Bolts and Washers to do this. Use the Allen Key to tighten the bolts. Ensure that the flat sections of the Soft Delta legs are flush with the Forearms.
 <img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/tighten_delta.jpg" width="500">
 <img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/attached_delta.jpg" width="400">
 
 
-17. **Put Legs through Base.** Orient the Legs so the wide lip on the Legs catches on the lip on the Base.
+16. **Put Legs through Base.** Orient the Legs so the wide lip on the Legs catches on the lip on the Base.
 <img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/run_legs.jpg" width="500">
 
-18. **Screw the legs to the Body.** I recommend tightening the legs gradually. Tighten the first leg a bit, then the second leg, then the third leg, then repeat until all legs are secure. 
+17. **Screw the legs to the Body.** I recommend tightening the legs gradually. Tighten the first leg a bit, then the second leg, then the third leg, then repeat until all legs are secure. 
 <img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/legs_attached.jpg" width="500">
 
 
