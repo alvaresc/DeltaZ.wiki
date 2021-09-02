@@ -153,7 +153,7 @@ void loop() {
 7. **Secure the Servos with the Self Tapping Screws.** Use the Screwdriver to do this.
 <img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/screw_servos_to_body.jpg" width="500">
 
-8. **Bolt Expansion Board onto Divider.** Use four of the 8mm Screws and four Nuts to do this. Use a Cross wrench (or pliers) to hold the nut and use the Allen Key to tighten. 
+8. **Bolt Expansion Board onto Divider.** Ensure that the Divider is oriented such that the shrouds on the Divider are facing the Expansion Board. Use four of the 8mm Screws and four Nuts to secure the Expansion Board. Use a Cross wrench (or pliers) to hold the nut and use the Allen Key to tighten. 
 <img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/expansion_on_divider.jpg" width="500">
 <img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/expansion_on_divider_back.jpg" width="300">
 
