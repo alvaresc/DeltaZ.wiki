@@ -156,6 +156,7 @@ void loop() {
 8. **Bolt Expansion Board onto Divider.** Ensure that the Divider is oriented such that the shrouds on the Divider are facing the Expansion Board. Use four of the 8mm Screws and four Nuts to secure the Expansion Board. Use a Cross wrench (or pliers) to hold the nut and use the Allen Key to tighten. 
 <img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/expansion_on_divider.jpg" width="500">
 <img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/expansion_on_divider_back.jpg" width="300">
+<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/side_of_board.jpg" width="500">
 
 Here is how I tightened the bolts using the Allen Key and Cross Wrench 
 
@@ -183,10 +184,13 @@ Here is how I tightened the bolts using the Allen Key and Cross Wrench
 15. **Attach the Soft Delta to the Forearms.** Use three 10mm Bolts and Washers to do this. Use the Allen Key to tighten the bolts. Ensure that the flat sections of the Soft Delta legs are flush with the Forearms.
 <img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/tighten_delta.jpg" width="500">
 <img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/attached_delta.jpg" width="400">
+<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/flush.PNG" width="500">
 
 
 16. **Put Legs through Base.** Orient the Legs so the wide lip on the Legs catches on the lip on the Base.
 <img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/run_legs.jpg" width="500">
+<img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/lips_catching.jpg" width="500">
+
 
 17. **Screw the legs to the Body.** I recommend tightening the legs gradually. Tighten the first leg a bit, then the second leg, then the third leg, then repeat until all legs are secure. 
 <img src="https://github.com/alvaresc/DeltaZ/blob/main/Images/legs_attached.jpg" width="500">
