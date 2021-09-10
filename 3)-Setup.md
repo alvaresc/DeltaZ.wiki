@@ -81,12 +81,12 @@ Good work, you just uploaded, ran, and modified your first Arduino sketch.
 # GUI
 In order to run the GUI for DeltaZ, you must have MATLAB Runtime Compiler (MRC) installed on your computer. Although MATLAB is not free, MRC is free. Once you have MRC installed, you should be able to run the DeltaZ GUI. 
 ### Install MATLAB Runtime Compiler
-Install MRC by visiting [here](https://www.mathworks.com/products/compiler/matlab-runtime.html). Since I created the GUI on MATLAB 2020a, you must install the version of MRC that corresponds to 2020a. When downloading, just click though by selecting yes and selecting the defaults. 
+Install MRC by visiting [here](https://www.mathworks.com/products/compiler/matlab-runtime.html). If you are running a computer with Windows, download the MATLAB 2020a version, and if you are using MacOS, download the MATLAB 2019b version. When downloading, just click though by selecting yes and selecting the defaults. 
 
-<img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/MRC_version.PNG" width = "800">
+<!--<img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/MRC_version.PNG" width = "800">-->
 
 ### Running the DeltaZ GUI
-1. Once you have MRC installed, you can download the DeltaZ files by navigating to the [main repository page](https://github.com/alvaresc/DeltaZ). Click on the green "Code" button, then click download ZIP. If you would like to clone the project so you have source control, I would recommend downloading [GitHub Desktop](https://desktop.github.com/) and watching this [video](https://www.youtube.com/watch?v=8yqQeTbFZUg) to learn how to clone the project.  If you plan on making contributions to the code or adding large amounts of code to the repository, then you may also want to fork the repo (learn more [here](https://www.youtube.com/watch?v=nT8KGYVurIU) and please leave a comment in discussion before creating any pull requests). Although it is cool to learn how to use GitHub for source control, I will recommend that you just downlead the ZIP file and use a local copy on your computer.
+1. Once you have the correct version of MRC installed, you can download the DeltaZ files by navigating to the [main repository page](https://github.com/alvaresc/DeltaZ). Click on the green "Code" button, then click download ZIP. If you would like to clone the project so you have source control, I would recommend downloading [GitHub Desktop](https://desktop.github.com/) and watching this [video](https://www.youtube.com/watch?v=8yqQeTbFZUg) to learn how to clone the project.  If you plan on making contributions to the code or adding large amounts of code to the repository, then you may also want to fork the repo (learn more [here](https://www.youtube.com/watch?v=nT8KGYVurIU) and please leave a comment in discussion before creating any pull requests). Although it is cool to learn how to use GitHub for source control, I will recommend that you just downlead the ZIP file and use a local copy on your computer.
 
 <img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/download_files.PNG" width = "800">
 
@@ -94,7 +94,7 @@ Install MRC by visiting [here](https://www.mathworks.com/products/compiler/matla
 
 3. Plug in your Arduino to your favorite port. 
 
-4. Navigate to the Arduino communications folder DeltaZ-main\GUI\DeltaZ_GUI_Compiled and run the application called DeltaZ_GUI. You computer computer may warn you that it is unsafe. Simply click on run anyway (I promise you that the GUI will not harm your computer). The GUI should pop open and look something like this:
+4. Navigate to the Arduino communications folder DeltaZ-main\GUI\DeltaZ_GUI_Compiled and run the application called DeltaZ_GUI (for Windowns) or DeltaZ_GUI_MacOS.app (for MacOS). You computer computer may warn you that it is unsafe. Simply click on run anyway (I promise you that the GUI will not harm your computer). The GUI should pop open and look something like this:
 <img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/opening_gui.png" width = "800">
 
 Also, please be patient with your GUI opening and getting running, it takes a bit of time to get moving. After getting it running, it should respond relatively quickly.
