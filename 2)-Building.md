@@ -94,7 +94,7 @@ Here is an image showing how I arranged the parts on the build plate of my 3D pr
 ### Soft Delta
 The Soft Delta is printed from TPU 95A which is a flexible material. 3D printing this part requires a bit more attention to detail, but with some persistence (and some luck), you will be able to successfully print TPU (even if you have a Bowden drive printer).
 
-If you have an Ultimaker, you are in luck, because Cura's default settings for TPU work pretty well. In particular, I would reccomend using adhesion, 20% infill with cross 3D pattern, and 0.2 mm layer height. Also, the 2.85mm filament for the Ultimaker is stiffer than the 1.75 mm filament of other printers, so the filament travels through the feed tube more easily. 
+If you have an Ultimaker, you are in luck, because Cura's default settings for TPU work pretty well. In particular, I would recommend using adhesion (or brim), 20% infill with cross 3D pattern, and 0.2 mm layer height. Also, the 2.85mm filament for the Ultimaker is stiffer than the 1.75 mm filament of other printers, so the filament travels through the feed tube more easily. 
 
 If you have any other 3D printer (either [Bowden or direct drive](https://airwolf3d.com/comparing-bowden-vs-direct-drive-3d-printer/)), then you will need to adjust a few of your printer's settings. The name of the game with printing with TPU is slow and steady. Here is a summary of the critical settings that I used to find success with a [Prusa Mini+](https://www.prusa3d.com/original-prusa-mini/) Bownden drive printer:
 * Extrusion Temp: 220 °C
@@ -102,6 +102,8 @@ If you have any other 3D printer (either [Bowden or direct drive](https://airwol
 * 0.2 mm layer height
 * All speeds at 25 mm/s
 * Extrusion multiplier: 1.15
+* Brim/adhesion
+* At least 20% infill (cross 3D pattern if possible)
 
 Again I highly recommend using SainSmart TPU if you are using 1.75 mm filament. [Here is a resource](https://www.sainsmart.com/products/all-colors-tpu-flexible-filament-1-75mm-0-8kg-1-76lb) with some more printing tips for SainSmart TPU. 
 
