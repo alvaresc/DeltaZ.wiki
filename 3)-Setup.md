@@ -94,7 +94,7 @@ Install MRC by visiting [here](https://www.mathworks.com/products/compiler/matla
 
 3. Plug in your Arduino to your favorite port. 
 
-4. Navigate to the Arduino communications folder DeltaZ-main\GUI\DeltaZ_GUI_Compiled and run the application called DeltaZ_GUI (for Windowns) or DeltaZ_GUI.app in the DeltaZ_GUI_MacOS folder (for MacOS). You computer computer may warn you that it is unsafe. Simply click on run anyway (I promise you that the GUI will not harm your computer). The GUI should pop open and look something like this:
+4. Navigate to the Arduino communications folder DeltaZ-main\GUI\DeltaZ_GUI_Compiled and run the application called DeltaZ_GUI (for Windowns) or MyAppInstaller_web.app (for MacOS). You computer computer may warn you that it is unsafe. Simply click on run anyway (I promise you that the GUI will not harm your computer). The GUI should pop open and look something like this:
 <img src = "https://github.com/alvaresc/DeltaZ/blob/main/Images/opening_gui.png" width = "800">
 
 Also, please be patient with your GUI opening and getting running, it takes a bit of time to get moving. After getting it running, it should respond relatively quickly.
